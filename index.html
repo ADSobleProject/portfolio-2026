@@ -1,1701 +1,372 @@
 <!doctype html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>김진혁 · 2026 마케팅 포트폴리오</title>
-<meta name="description" content="김진혁 · JFC 본사 마케팅팀 대리. 2026년 1월–11월 외식 프랜차이즈 마케팅 12개 프로젝트 — 매장 매출, 가맹 리드, AI·자동화 인프라.">
-<meta name="author" content="김진혁">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f6f4ef">
-<meta property="og:type" content="article">
-<meta property="og:title" content="김진혁 · 2026 마케팅 포트폴리오">
-<meta property="og:description" content="외식 프랜차이즈 마케팅 1년의 기록. 매장 매출부터 가맹 리드, AI·자동화 인프라까지 12개 프로젝트.">
-<meta property="og:image" content="img/sk_poster.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23191a1c'/%3E%3Crect x='16' y='18' width='32' height='4' fill='%23c8471e'/%3E%3Crect x='16' y='30' width='32' height='4' fill='%23f6f4ef'/%3E%3Crect x='16' y='42' width='18' height='4' fill='%23f0a37f'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<style>
-/* ==========================================================================
-   김진혁 · 2026 마케팅 포트폴리오 — responsive web
-   base: Pretendard / cream paper / ink / terracotta accent / deep green
-   ========================================================================== */
-:root{
-  --ink:#191a1c; --sub:#5d6168; --mute:#9a9ea5; --line:#d9d6cf; --bg:#f6f4ef;
-  --card:#fffdf8; --acc:#c8471e; --g:#1f4d36; --peach:#f0a37f;
-  --hd:64px; --wrap:1240px;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{
-  margin:0;background:var(--bg);color:var(--ink);
-  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  font-size:16px;line-height:1.62;word-break:keep-all;overflow-wrap:break-word;
-  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
-}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit}
-h1,h2,h3,h4,h5,p,figure,ul,ol{margin:0}
-ul,ol{padding:0;list-style:none}
-[hidden]{display:none!important}
-::selection{background:var(--acc);color:#fff}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-
-.wrap{width:min(calc(100% - 48px),var(--wrap));margin-inline:auto}
-.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.skip{position:fixed;left:16px;top:-60px;z-index:200;background:var(--ink);color:#fff;padding:10px 16px;font-size:13px;transition:top .2s}
-.skip:focus{top:12px}
-
-/* ---------- progress / header ---------- */
-.progress{position:fixed;inset:0 0 auto;height:2px;z-index:80;pointer-events:none}
-.progress i{display:block;height:100%;width:0;background:var(--acc);transition:width .1s linear}
-.site-head{position:fixed;inset:0 0 auto;z-index:70;background:rgba(246,244,239,.84);backdrop-filter:blur(14px) saturate(150%);-webkit-backdrop-filter:blur(14px) saturate(150%);border-bottom:1px solid transparent;transition:background .25s,border-color .25s}
-.site-head.is-stuck{background:rgba(246,244,239,.95);border-bottom-color:var(--line)}
-.site-head.open{background:var(--bg)}
-.head-in{width:min(calc(100% - 48px),var(--wrap));margin-inline:auto;height:var(--hd);display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:flex;align-items:baseline;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:17px;line-height:1}
-.brand em{font-style:normal;font-size:9.5px;letter-spacing:.2em;color:var(--mute);font-weight:800}
-.nav{display:flex;align-items:center;gap:28px}
-.nav a{position:relative;font-size:13.5px;font-weight:700;color:var(--sub);padding:6px 0;letter-spacing:-.01em;transition:color .2s}
-.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--acc);transition:right .28s ease}
-.nav a:hover,.nav a.is-active{color:var(--ink)}
-.nav a:hover::after,.nav a.is-active::after{right:0}
-.menu-btn{display:none;width:42px;height:42px;align-items:center;justify-content:center;background:transparent;border:1px solid var(--line);cursor:pointer}
-.menu-btn .bars{position:relative;display:block;width:16px;height:1.5px;background:var(--ink);transition:background .2s}
-.menu-btn .bars::before,.menu-btn .bars::after{content:"";position:absolute;left:0;width:16px;height:1.5px;background:var(--ink);transition:transform .25s,top .25s}
-.menu-btn .bars::before{top:-5px}
-.menu-btn .bars::after{top:5px}
-.site-head.open .menu-btn .bars{background:transparent}
-.site-head.open .menu-btn .bars::before{top:0;transform:rotate(45deg)}
-.site-head.open .menu-btn .bars::after{top:0;transform:rotate(-45deg)}
-
-/* ---------- hero ---------- */
-.hero{position:relative;background:#141517;color:#f4f1ea;padding:calc(var(--hd) + 58px) 0 60px;min-height:min(100svh,940px);display:flex;align-items:center;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:
-  radial-gradient(900px 540px at 88% 4%,rgba(31,77,54,.55),transparent 62%),
-  radial-gradient(760px 480px at -4% 96%,rgba(200,71,30,.26),transparent 62%)}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(255,255,255,.12)}
-.hero-in{position:relative;display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:clamp(32px,5vw,76px);align-items:center;z-index:1}
-.hero-copy{min-width:0}
-.kick{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;font-weight:800;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
-.kick::before{content:"";width:24px;height:1px;background:currentColor;flex:none}
-.hero .kick{color:var(--peach)}
-.hero h1{font-size:clamp(38px,6.1vw,84px);line-height:1.06;letter-spacing:-.038em;font-weight:800;margin:26px 0 0}
-.hero h1 span{color:var(--peach)}
-.hero-sub{font-size:clamp(14px,1.5vw,18px);color:#d8d5cd;margin:26px 0 0;line-height:1.7;font-weight:600}
-.brands{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;font-size:clamp(12px,1.15vw,14px);color:#a9adb4;letter-spacing:-.01em}
-.brands li{position:relative;padding-left:15px}
-.brands li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;background:var(--peach);opacity:.8}
-.hero-meta{font-size:11.5px;letter-spacing:.12em;color:#8b9097;margin:24px 0 0;text-transform:uppercase}
-.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0 0}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;background:var(--ink);color:#fff;border:1px solid var(--ink);font-size:13px;font-weight:800;letter-spacing:.01em;transition:transform .2s,background .2s,color .2s,border-color .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn.ghost{background:transparent;border-color:rgba(255,255,255,.34);color:#f4f1ea}
-.btn.ghost:hover{border-color:var(--peach);color:var(--peach)}
-.hero .btn{background:#f2efe8;border-color:#f2efe8;color:var(--ink)}
-.hero .btn:hover{background:#fff;border-color:#fff;color:var(--acc)}
-.hero .btn.ghost{background:transparent;border-color:rgba(255,255,255,.34);color:#f4f1ea}
-.hero .btn.ghost:hover{border-color:var(--peach);color:var(--peach)}
-.btn.small{padding:9px 16px;font-size:12px}
-.hero-collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.5fr 1fr 1fr;gap:9px;height:clamp(340px,44vw,540px);min-width:0}
-.hero-collage .shot-fig{margin:0}
-.hero-collage .big{grid-column:1/-1}
-.hero-collage .shot{border:0;height:100%;background:#222}
-.hero-collage .shot img{height:100%;object-fit:cover}
-.hero-collage figcaption{display:none}
-
-/* ---------- section shells ---------- */
-.sec{position:relative;padding:clamp(62px,8vw,118px) 0;scroll-margin-top:var(--hd)}
-.sec-head{max-width:900px;margin-bottom:clamp(30px,4vw,54px)}
-.sec-head h2{font-size:clamp(26px,3.7vw,46px);line-height:1.24;letter-spacing:-.032em;font-weight:800;margin:14px 0 0}
-.lead{font-size:clamp(14.5px,1.25vw,17px);color:var(--sub);line-height:1.75;margin:16px 0 0;max-width:74ch}
-.note{font-size:11.5px;color:var(--mute);line-height:1.7;margin:18px 0 0}
-.src-foot{margin-top:clamp(28px,4vw,48px);padding-top:14px;border-top:1px solid var(--line);font-size:11px;color:var(--mute);line-height:1.7}
-
-/* ---------- overview ---------- */
-.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
-.kpi{padding:24px 22px 2px 0;border-right:1px solid var(--line);margin-right:22px;min-width:0}
-.kpi:last-child{border-right:0;margin-right:0;padding-right:0}
-.kpi b{display:block;font-size:clamp(30px,3.6vw,50px);line-height:1.05;font-weight:800;letter-spacing:-.035em;color:var(--acc);font-variant-numeric:tabular-nums}
-.kpi b small{font-size:.46em;font-weight:800;letter-spacing:-.01em;margin-left:2px;vertical-align:.14em}
-.kpi h3{font-size:13.5px;font-weight:800;letter-spacing:-.01em;margin:10px 0 5px}
-.kpi p{font-size:12px;color:var(--sub);line-height:1.55;margin:0}
-.caps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.6vw,34px);margin-top:clamp(34px,4.6vw,58px)}
-.cap{border-top:2px solid var(--ink);padding-top:15px}
-.cap h3{font-size:11px;letter-spacing:.16em;font-weight:800;color:var(--mute);margin:0 0 10px}
-.cap li{position:relative;font-size:14px;line-height:1.55;padding:8px 0 8px 16px;border-bottom:1px solid rgba(217,214,207,.75)}
-.cap li::before{content:"";position:absolute;left:0;top:17px;width:5px;height:5px;background:var(--ink)}
-
-/* ---------- AI showcase (dark) ---------- */
-.sec-dark{background:#15181a;color:#f2efe8;background-image:radial-gradient(1000px 560px at 92% -12%,rgba(31,77,54,.5),transparent 62%)}
-.sec-dark .kick{color:var(--peach)}
-.sec-dark .lead{color:#b6bac1}
-.sec-dark .note{color:#888e96}
-.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding-top:10px;border-top:1px solid rgba(255,255,255,.2);margin-bottom:clamp(26px,3.6vw,44px)}
-.tab{appearance:none;-webkit-appearance:none;display:flex;flex-direction:column;gap:5px;text-align:left;background:transparent;border:1px solid rgba(255,255,255,.16);padding:16px 17px 20px;cursor:pointer;position:relative;transition:background .2s,border-color .2s,color .2s;color:#cfd3d9}
-.tab:hover{border-color:rgba(240,163,127,.55)}
-.tab .t-no{font-size:10.5px;letter-spacing:.18em;font-weight:800;color:#868c94}
-.tab strong{font-size:clamp(14px,1.3vw,16.5px);font-weight:800;letter-spacing:-.015em;line-height:1.4;color:#f2efe8}
-.tab em{font-style:normal;font-size:11px;letter-spacing:.08em;color:#7f858d}
-.tab[aria-selected="true"]{background:#f2efe8;border-color:#f2efe8;color:var(--ink)}
-.tab[aria-selected="true"] strong{color:var(--ink)}
-.tab[aria-selected="true"] .t-no{color:var(--acc)}
-.tab[aria-selected="true"] em{color:#6c7178}
-.tab[aria-selected="true"]::after{content:"";position:absolute;left:17px;right:17px;bottom:11px;height:2px;background:var(--acc)}
-.panel{animation:panelIn .35s ease both}
-@keyframes panelIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.panel-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(26px,4.4vw,60px);align-items:start}
-.panel h3{font-size:clamp(21px,2.5vw,32px);line-height:1.32;letter-spacing:-.028em;font-weight:800;color:#fff;margin:0 0 12px}
-.panel-lead{font-size:14px;line-height:1.8;color:#b6bac1;margin:0 0 26px;max-width:52ch}
-.flow{margin:0 0 26px;counter-reset:fl}
-.flow li{position:relative;margin-left:6px;padding:0 0 20px 30px;border-left:1px solid rgba(255,255,255,.18)}
-.flow li:last-child{border-left-color:transparent;padding-bottom:2px}
-.flow li::before{content:"";position:absolute;left:-5px;top:5px;width:9px;height:9px;border-radius:50%;background:var(--peach);box-shadow:0 0 0 3px rgba(240,163,127,.16)}
-.fl{font-size:10px;letter-spacing:.18em;font-weight:800;color:var(--peach);display:block}
-.ft{display:block;font-size:15px;font-weight:800;color:#fff;letter-spacing:-.015em;margin:2px 0 4px}
-.flow p{font-size:12.8px;line-height:1.7;color:#a9aeb6;margin:0;max-width:46ch}
-.mini-kpis{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.18);padding-top:16px;margin:0 0 24px}
-.mini-kpis div{padding-right:12px;border-right:1px solid rgba(255,255,255,.12);min-width:0}
-.mini-kpis div:last-child{border-right:0}
-.mini-kpis b{display:block;font-size:clamp(17px,1.9vw,23px);line-height:1.15;font-weight:800;letter-spacing:-.03em;color:var(--peach);font-variant-numeric:tabular-nums}
-.mini-kpis span{display:block;font-size:10.5px;line-height:1.4;color:#8f959d;margin-top:5px}
-.more{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:#fff;padding-bottom:3px;border-bottom:1px solid rgba(255,255,255,.45);transition:color .2s,border-color .2s}
-.more:hover{color:var(--peach);border-color:var(--peach)}
-.panel-media{column-count:2;column-gap:10px}
-.panel-media .shot-fig{margin:0 0 10px;break-inside:avoid}
-.panel-media .shot{border-color:rgba(255,255,255,.14);background:#fff}
-.panel-media figcaption{color:#8f959d}
-.panel-media .panel-note{break-inside:avoid;font-size:11px;color:#8f959d;line-height:1.65;padding:10px 0 0;border-top:1px solid rgba(255,255,255,.14)}
-.tool-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;break-inside:avoid}
-.tool-chips span{font-size:10.5px;font-weight:700;color:#d7d9dd;border:1px solid rgba(255,255,255,.22);padding:4px 9px}
-
-/* ---------- projects: filter ---------- */
-.filter-bar{position:sticky;top:var(--hd);z-index:30;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 16px;padding:13px 0;margin-bottom:clamp(20px,3vw,32px);background:var(--bg);border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
-.filters{display:flex;flex-wrap:wrap;gap:7px}
-.chip{appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border:1px solid var(--line);background:var(--card);color:var(--sub);font-size:12.5px;font-weight:800;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
-.chip span{font-size:10.5px;font-weight:800;color:var(--mute);font-variant-numeric:tabular-nums}
-.chip:hover{border-color:var(--ink);color:var(--ink)}
-.chip.is-on{background:var(--ink);border-color:var(--ink);color:#fff}
-.chip.is-on span{color:var(--peach)}
-.filter-count{font-size:11.5px;color:var(--mute);letter-spacing:.06em;margin:0;font-variant-numeric:tabular-nums}
-
-/* ---------- projects: cards ---------- */
-.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.7vw,22px)}
-.pcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);transition:transform .25s,box-shadow .25s,border-color .25s;min-width:0}
-.pcard:hover{transform:translateY(-3px);box-shadow:0 22px 44px -30px rgba(0,0,0,.5);border-color:#c6c1b7}
-.pcard-media{display:block;width:100%;padding:0;border:0;border-bottom:1px solid var(--line);background:#e9e5dc;aspect-ratio:4/3;overflow:hidden;cursor:zoom-in;position:relative}
-.pcard-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.pcard:hover .pcard-media img{transform:scale(1.04)}
-.pcard-chart{display:flex;flex-direction:column;justify-content:center;gap:9px;padding:18px 18px 16px;background:#efece4;cursor:default}
-.pcard-chart .mc-title{font-size:10px;letter-spacing:.1em;font-weight:800;color:var(--mute);margin:0 0 2px}
-.mc-row{font-size:10.5px;color:var(--sub);line-height:1.3}
-.mc-row b{float:right;color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
-.mc-bar{height:7px;background:#ddd8cd;margin-top:4px;clear:both}
-.mc-bar i{display:block;height:100%;background:#8a8f97}
-.mc-bar i.hot{background:var(--acc)}
-.pcard-body{display:flex;flex-direction:column;gap:7px;padding:16px 17px 18px;flex:1;min-width:0}
-.pcard-top{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.12em;font-weight:800;color:var(--mute)}
-.pcard-top .num{color:var(--acc)}
-.tags{display:flex;flex-wrap:wrap;gap:4px;margin-left:auto;letter-spacing:0}
-.tag{font-size:9.5px;font-weight:800;letter-spacing:.01em;color:var(--sub);border:1px solid var(--line);padding:2px 6px;white-space:nowrap}
-.pcard h3{font-size:clamp(15.5px,1.45vw,18.5px);line-height:1.42;letter-spacing:-.022em;font-weight:800;margin:1px 0 0}
-.pcard h3 a{transition:color .2s}
-.pcard h3 a:hover{color:var(--acc)}
-.pcard-meta{font-size:11px;color:var(--mute);line-height:1.5}
-.pcard-sum{font-size:12px;color:var(--sub);line-height:1.62}
-.pcard-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px;padding-top:11px;border-top:1px solid var(--line)}
-.pcard-kpis b{display:block;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--ink);line-height:1.2;font-variant-numeric:tabular-nums}
-.pcard-kpis span{display:block;font-size:9.5px;color:var(--mute);line-height:1.35;margin-top:3px}
-.pcard-more{margin-top:auto;padding-top:12px;font-size:11.5px;font-weight:800;color:var(--acc);display:inline-flex;align-items:center;gap:4px}
-.pcard-more:hover{text-decoration:underline;text-underline-offset:3px}
-
-/* ---------- projects: details ---------- */
-.detail-list{margin-top:clamp(46px,6vw,80px)}
-.pdetail{padding:clamp(34px,4.6vw,60px) 0;border-top:1px solid var(--line);scroll-margin-top:calc(var(--hd) + 94px)}
-.pdetail:first-child{border-top:2px solid var(--ink)}
-.pdetail-head{position:relative;margin-bottom:clamp(22px,3vw,34px);padding-right:8px}
-.pdetail-no{position:absolute;right:0;top:-12px;font-size:clamp(44px,7vw,92px);line-height:1;font-weight:800;letter-spacing:-.05em;color:rgba(25,26,28,.055);pointer-events:none;font-variant-numeric:tabular-nums}
-.pdetail-head h3{font-size:clamp(22px,2.9vw,35px);line-height:1.26;letter-spacing:-.03em;font-weight:800;margin:11px 0 0;max-width:24ch}
-.pdetail-head .lead{font-size:14px;margin-top:12px;max-width:66ch}
-.pdetail-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,4vw,52px);align-items:start}
-.pdetail-grid.solo{grid-template-columns:minmax(0,1fr)}
-.pdetail-grid.solo .pdetail-text{max-width:840px}
-.pdetail-text{min-width:0}
-.filter-empty{padding:44px 0;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
-.blk{border-top:2px solid var(--ink);padding-top:13px;margin:0 0 24px}
-.blk h4{font-size:10.5px;letter-spacing:.18em;font-weight:800;color:var(--mute);margin:0 0 9px}
-.blk li{position:relative;font-size:13.5px;line-height:1.65;color:#2b2d31;padding:6px 0 6px 15px}
-.blk li::before{content:"";position:absolute;left:0;top:14px;width:5px;height:5px;background:var(--ink)}
-.blk li b{font-weight:800}
-.kpis{display:grid;border-top:2px solid var(--ink);margin:0 0 4px}
-.kpis.k4{grid-template-columns:repeat(4,1fr)}
-.kpis.k3{grid-template-columns:repeat(3,1fr)}
-.kpis.k2{grid-template-columns:repeat(2,1fr)}
-.kpis .kpi{padding:16px 14px 0 0;margin-right:0;border-right:1px solid var(--line)}
-.kpis .kpi:last-child{border-right:0}
-.kpis .kpi b{font-size:clamp(22px,2.4vw,30px)}
-.kpis .kpi h3{display:none}
-.kpis .kpi span{display:block;font-size:11.5px;color:var(--sub);line-height:1.5;margin-top:7px}
-.pdetail .note{margin-top:20px}
-.gal{column-count:2;column-gap:12px;min-width:0}
-.gal.g3{column-count:3}
-.gal.g1{column-count:1}
-.shot-fig{break-inside:avoid;margin:0 0 12px;min-width:0}
-.shot{position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;overflow:hidden;cursor:zoom-in;-webkit-tap-highlight-color:transparent}
-.shot img{width:100%;height:auto;display:block;transition:transform .55s ease}
-.shot:hover img{transform:scale(1.025)}
-.shot.contain img{background:#fff}
-.zoom-ico{position:absolute;right:8px;bottom:8px;padding:3px 7px;background:rgba(20,21,23,.8);color:#fff;font-size:9.5px;letter-spacing:.06em;font-weight:800;opacity:0;transform:translateY(3px);transition:opacity .2s,transform .2s;pointer-events:none}
-.shot:hover .zoom-ico,.shot:focus-visible .zoom-ico{opacity:1;transform:none}
-@media (hover:none){.zoom-ico{opacity:.8;transform:none}}
-.shot-fig figcaption{font-size:11px;color:var(--sub);line-height:1.55;margin-top:6px;letter-spacing:-.01em}
-
-/* before / after */
-.ba{display:grid;grid-template-columns:1fr 34px 1fr;align-items:stretch;gap:8px;border-top:2px solid var(--ink);padding-top:16px;margin:0 0 24px}
-.ba-card{background:#fff;border:1px solid var(--line);padding:16px}
-.ba-card.after{background:var(--ink);border-color:var(--ink);color:#fff}
-.ba-card h5{font-size:10px;letter-spacing:.16em;font-weight:800;color:var(--mute);margin:0}
-.ba-card.after h5{color:var(--peach)}
-.ba-big{font-size:clamp(19px,2.1vw,26px);font-weight:800;letter-spacing:-.035em;margin:7px 0 8px;line-height:1.15}
-.ba-card p{font-size:11px;line-height:1.6;color:var(--sub);margin:0}
-.ba-card.after p{color:#c3c6cc}
-.ba-arrow{display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:var(--acc)}
-
-/* place diagnosis chart */
-.chart{border-top:2px solid var(--ink);padding-top:16px;margin:0 0 24px}
-.chart-title{font-size:11.5px;color:var(--sub);margin:0 0 18px}
-.chart-row{margin-bottom:18px}
-.chart-row .cl{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:13px;margin-bottom:7px}
-.chart-row .cl b{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
-.bar{height:14px;background:#e6e2da;overflow:hidden}
-.bar i{display:block;height:100%;background:#8a8f97}
-.bar i.hot{background:var(--acc)}
-
-/* ---------- timeline ---------- */
-.tl-wrap{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.62fr);gap:clamp(24px,5vw,64px);align-items:start}
-.tl-side{position:sticky;top:calc(var(--hd) + 26px)}
-.tl-side h2{font-size:clamp(26px,3.4vw,42px);line-height:1.24;letter-spacing:-.032em;font-weight:800;margin:14px 0 0}
-.tl-side .lead{font-size:13.5px;margin-top:14px}
-.tl-toggle{margin-top:20px}
-.tl-list{border-top:2px solid var(--ink)}
-.tl-item{border-bottom:1px solid var(--line)}
-.tl-btn{display:grid;grid-template-columns:58px minmax(0,1fr) 16px;align-items:center;gap:12px;width:100%;padding:15px 2px;background:none;border:0;text-align:left;cursor:pointer}
-.tl-month{font-size:14px;font-weight:800;color:var(--acc);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.tl-head{font-size:clamp(13.5px,1.35vw,15.5px);font-weight:700;letter-spacing:-.02em;color:var(--ink);line-height:1.45}
-.tl-ico{position:relative;width:13px;height:13px;justify-self:end;flex:none}
-.tl-ico::before,.tl-ico::after{content:"";position:absolute;background:var(--ink);transition:transform .25s,opacity .25s}
-.tl-ico::before{left:0;right:0;top:6px;height:1.5px}
-.tl-ico::after{top:0;bottom:0;left:6px;width:1.5px}
-.tl-item.is-open .tl-ico::after{transform:rotate(90deg);opacity:0}
-.tl-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
-.tl-item.is-open .tl-panel{grid-template-rows:1fr}
-.tl-panel-in{overflow:hidden}
-.tl-panel p{padding:0 2px 17px;font-size:13px;line-height:1.72;color:var(--sub);max-width:70ch}
-.tl-btn:hover .tl-head{color:var(--acc)}
-
-/* ---------- next ---------- */
-.next{background:var(--ink);color:#f2efe8;padding:clamp(58px,7.6vw,104px) 0;scroll-margin-top:var(--hd);background-image:radial-gradient(900px 480px at 12% 110%,rgba(31,77,54,.5),transparent 60%)}
-.next .kick{color:var(--peach)}
-.next h2{font-size:clamp(27px,3.7vw,46px);line-height:1.22;letter-spacing:-.032em;font-weight:800;margin:13px 0 0}
-.next .lead{color:#b6bac1}
-.next-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,40px);margin-top:clamp(30px,4vw,50px)}
-.next-card{border-top:1px solid rgba(255,255,255,.55);padding-top:16px}
-.next-card .when{display:block;font-size:10.5px;letter-spacing:.16em;font-weight:800;color:var(--peach)}
-.next-card h3{font-size:clamp(17px,1.8vw,21px);letter-spacing:-.025em;font-weight:800;margin:7px 0 8px;line-height:1.3}
-.next-card p{font-size:12.5px;line-height:1.72;color:#b6bac1;margin:0}
-.sign{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-top:clamp(38px,5.6vw,70px);padding-top:26px;border-top:1px solid rgba(255,255,255,.18)}
-.sign b{display:block;font-size:clamp(26px,3.6vw,38px);letter-spacing:-.04em;line-height:1.1}
-.sign span{display:block;font-size:12px;color:#8f959d;margin-top:5px}
-.sign .sign-note{font-size:11px;color:#7f858d;line-height:1.7;text-align:right;max-width:44ch}
-
-/* ---------- footer ---------- */
-.site-foot{padding:30px 0 40px;background:var(--bg);border-top:1px solid var(--line)}
-.foot-in{display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap;font-size:11px;color:var(--mute)}
-.foot-in p{margin:0;line-height:1.7}
-.to-top{font-size:11px;font-weight:800;color:var(--sub);border-bottom:1px solid var(--line);padding-bottom:2px}
-.to-top:hover{color:var(--acc);border-color:var(--acc)}
-
-/* ---------- lightbox ---------- */
-.lb{position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;padding:clamp(48px,5vw,64px) clamp(12px,4vw,64px);background:rgba(13,14,15,.95);opacity:0;transition:opacity .22s ease}
-.lb.open{opacity:1}
-.lb-stage{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:100%;max-height:100%}
-.lb-img{max-width:min(1180px,100%);max-height:calc(100svh - 170px);width:auto;height:auto;object-fit:contain;background:#fff;box-shadow:0 30px 80px rgba(0,0,0,.55);transform:scale(.985);transition:transform .22s ease}
-.lb.open .lb-img{transform:none}
-.lb-cap{color:#d5d8dd;font-size:12px;line-height:1.6;text-align:center;max-width:70ch}
-.lb-count{font-size:10px;letter-spacing:.18em;color:#8a9098;font-variant-numeric:tabular-nums}
-.lb-close{position:absolute;top:10px;right:12px;width:42px;height:42px;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.06);color:#fff;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
-.lb-close:hover{background:rgba(255,255,255,.16)}
-.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border:1px solid rgba(255,255,255,.32);background:rgba(20,21,23,.5);color:#fff;font-size:17px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
-.lb-nav:hover{background:rgba(255,255,255,.16)}
-.lb-prev{left:8px}
-.lb-next{right:8px}
-.lb-nav[disabled]{opacity:.25;cursor:default}
-
-/* ---------- reveal ---------- */
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-
-/* ---------- responsive ---------- */
-@media (max-width:1080px){
-  .card-grid{grid-template-columns:repeat(2,1fr)}
-  .hero-in{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px}
-  .hero h1{font-size:clamp(36px,5.4vw,60px)}
-  .kpi-grid{grid-template-columns:1fr 1fr}
-  .kpi{padding:20px 18px 2px 0;margin-right:0;border-right:0;border-bottom:1px solid var(--line)}
-  .kpi:nth-child(odd){border-right:1px solid var(--line);margin-right:18px;padding-right:18px}
-  .kpi:nth-last-child(-n+2){border-bottom:0}
-  .caps{grid-template-columns:1fr 1fr}
-  .caps .cap:last-child{grid-column:1/-1;margin-top:6px}
-  .pdetail-grid{grid-template-columns:1fr;gap:26px}
-  .pdetail-head h3{max-width:30ch}
-  .panel-grid{grid-template-columns:1fr;gap:30px}
-  .panel-media{column-count:3}
-  .tl-wrap{grid-template-columns:1fr;gap:26px}
-  .tl-side{position:static;display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 24px}
-  .tl-side .lead{flex:1 1 320px;margin-top:0}
-  .tl-toggle{margin-top:0}
-  .next-grid{grid-template-columns:1fr;gap:22px}
-}
-@media (max-width:900px){
-  :root{--hd:58px}
-  .nav{gap:20px}
-  .hero{padding:calc(var(--hd) + 44px) 0 48px;min-height:0}
-  .hero-collage{height:clamp(300px,52vw,420px)}
-  .kpis.k4{grid-template-columns:1fr 1fr}
-  .kpis.k4 .kpi:nth-child(2){border-right:0}
-}
-@media (max-width:820px){
-  :root{--hd:56px}
-  .wrap,.head-in{width:min(calc(100% - 36px),var(--wrap))}
-  .menu-btn{display:flex}
-  .nav{position:fixed;left:0;right:0;top:var(--hd);flex-direction:column;align-items:stretch;gap:0;padding:6px 18px 18px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 24px 40px -30px rgba(0,0,0,.4);opacity:0;transform:translateY(-10px);pointer-events:none;visibility:hidden;transition:opacity .22s,transform .22s,visibility .22s;max-height:calc(100svh - var(--hd));overflow:auto}
-  .site-head.open .nav{opacity:1;transform:none;pointer-events:auto;visibility:visible}
-  .nav a{padding:14px 2px;border-top:1px solid var(--line);font-size:14px}
-  .nav a::after{display:none}
-  .hero-in{grid-template-columns:1fr;gap:30px}
-  .hero-copy{order:1}
-  .hero-collage{order:2;height:clamp(280px,62vw,380px)}
-  .hero h1{font-size:clamp(36px,10.4vw,62px);margin-top:20px}
-  .hero-sub{margin-top:20px}
-  .hero-meta{font-size:10.5px;margin-top:18px}
-  .hero-cta{margin-top:24px}
-  .tabs{grid-template-columns:1fr;gap:6px;padding-top:0;border-top:0}
-  .tab{padding:13px 15px 15px}
-  .tab[aria-selected="true"]::after{display:none}
-  .mini-kpis{grid-template-columns:1fr 1fr;gap:14px 0}
-  .mini-kpis div:nth-child(2n){border-right:0}
-  .panel-media{column-count:2}
-  .filter-bar{top:var(--hd);padding:11px 0}
-  .filters{flex-wrap:nowrap;overflow-x:auto;width:100%;padding:1px 18px 3px 0;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
-  .filters::-webkit-scrollbar{display:none}
-  .filter-bar::after{content:"";position:absolute;right:0;top:1px;bottom:1px;width:26px;pointer-events:none;background:linear-gradient(90deg,rgba(246,244,239,0),var(--bg) 78%)}
-  .chip{flex:none;padding:8px 11px;font-size:11.5px}
-  .chip span{font-size:10px}
-  .filter-count{display:none}
-  .card-grid{grid-template-columns:1fr 1fr;gap:12px}
-  .pcard-body{padding:13px 13px 15px}
-  .pcard-sum{display:none}
-  .pcard-kpis b{font-size:11.5px}
-  .pcard-kpis span{font-size:9px}
-  .pdetail{padding:32px 0;scroll-margin-top:calc(var(--hd) + 76px)}
-  .pdetail-no{font-size:54px;top:-6px}
-  .gal{column-count:2;column-gap:10px}
-  .shot-fig{margin-bottom:10px}
-  .next .sign{flex-direction:column;align-items:flex-start}
-  .sign .sign-note{text-align:left}
-}
-@media (max-width:600px){
-  .wrap,.head-in{width:min(calc(100% - 28px),var(--wrap))}
-  .brand em{display:none}
-  .sec{padding:52px 0}
-  .sec-head{margin-bottom:26px}
-  .kpi-grid{grid-template-columns:1fr 1fr}
-  .kpi{padding:16px 12px 0 0}
-  .kpi:nth-child(odd){margin-right:12px;padding-right:12px}
-  .kpi b{font-size:clamp(26px,7.6vw,34px)}
-  .kpi h3{font-size:12px}
-  .kpi p{font-size:11px}
-  .caps{grid-template-columns:1fr;gap:18px}
-  .caps .cap:last-child{grid-column:auto}
-  .card-grid{grid-template-columns:1fr}
-  .pcard-media{aspect-ratio:4/3}
-  .pcard-sum{display:block}
-  .pcard h3{font-size:17px}
-  .pcard-kpis b{font-size:13px}
-  .pcard-kpis span{font-size:10px}
-  .kpis{grid-template-columns:1fr 1fr!important}
-  .kpis .kpi{border-right:1px solid var(--line)}
-  .kpis .kpi:nth-child(2n){border-right:0}
-  .kpis .kpi:nth-child(n+3){border-top:1px solid var(--line);margin-top:12px}
-  .ba{grid-template-columns:1fr}
-  .ba-arrow{transform:rotate(90deg);padding:2px 0}
-  .tl-btn{grid-template-columns:44px minmax(0,1fr) 14px;gap:8px;padding:13px 2px}
-  .tl-month{font-size:12.5px}
-  .tl-head{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px}
-  .tl-panel p{font-size:12.5px}
-  .panel-media{column-count:2}
-  .lb{padding:56px 10px 20px}
-  .lb-img{max-height:calc(100svh - 190px)}
-  .lb-close{top:6px;right:6px;width:40px;height:40px}
-  .lb-nav{width:38px;height:38px}
-  .lb-prev{left:4px}
-  .lb-next{right:4px}
-  .foot-in{flex-direction:column;align-items:flex-start;gap:8px}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-  .reveal{opacity:1;transform:none}
-}
-@media print{
-  .site-head,.progress,.menu-btn,.filters,.filter-bar,.lb,.to-top,.hero-cta{display:none!important}
-  body{background:#fff}
-  .hero{background:#fff;color:#000;min-height:0;padding:20px 0}
-  .hero .kick,.hero h1 span{color:var(--acc)}
-  .hero::before,.hero::after{display:none}
-  .sec{padding:22px 0;break-inside:avoid}
-  .pdetail{break-inside:avoid;page-break-inside:avoid}
-  .reveal{opacity:1;transform:none}
-  .pcard{break-inside:avoid}
-  .card-grid{grid-template-columns:repeat(3,1fr)}
-}
-
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김진혁 · 2026 마케팅 · 그로스 쇼케이스 | JFC 마케팅팀 대리/팀장</title>
+  <meta name="description" content="김진혁(유한회사 제이에프씨 JFC 본사 마케팅팀 대리/팀장 · 총 경력 4년 8개월)의 2026년 외식 프랜차이즈 마케팅 및 웹·AI 자동화 쇼케이스. 과거 Project Soble(2024.10–2026.01) 운영 이력을 바탕으로 현재 JFC 업무에 전념하며 실행한 4개 브랜드 12개 프로젝트 기록.">
+  <meta name="author" content="김진혁">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFFDF5">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="김진혁 · 2026 마케팅 · 그로스 쇼케이스 | JFC 마케팅팀 대리/팀장">
+  <meta property="og:description" content="김진혁 · 유한회사 제이에프씨(JFC) 본사 마케팅팀 대리/팀장(현재 JFC 전념 · 과거 Project Soble 운영). 매장 매출 성장부터 가맹 모집 퍼널, 신규 가맹점 오픈마케팅 교육, 자사 웹·AI 자동화 인프라까지 2026년 12개 프로젝트 실행 아카이브.">
+  <meta property="og:image" content="img/sk_poster.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23241A13'/%3E%3Crect x='16' y='19' width='32' height='5' rx='2' fill='%23F7CE46'/%3E%3Crect x='16' y='30' width='32' height='5' rx='2' fill='%23FFFDF5'/%3E%3Crect x='16' y='41' width='20' height='5' rx='2' fill='%238AD8AE'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
 <body>
-<noscript><style>.panel[hidden]{display:block!important}.panel{padding-top:28px}.tl-panel{grid-template-rows:1fr!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
-<a class="skip" href="#overview">본문으로 건너뛰기</a>
-<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+  <a class="skip-link" href="#mainContent">본문으로 건너뛰기</a>
 
-<header class="site-head" id="siteHead">
-  <div class="head-in">
-    <a class="brand" href="#top" aria-label="맨 위로"><span>김진혁</span><em>2026 PORTFOLIO</em></a>
-    <nav class="nav" id="nav" aria-label="주요 섹션">
-      <a href="#overview">개요</a>
-      <a href="#automation">AI·자동화</a>
-      <a href="#projects">프로젝트</a>
-      <a href="#timeline">타임라인</a>
-      <a href="#next">NEXT</a>
-    </nav>
-    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="메뉴">
-      <span class="bars" aria-hidden="true"></span>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="최상단으로 이동">
+        <span class="brand-glyph" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <rect x="1" y="2" width="12" height="2" rx="1" fill="#F7CE46"/>
+            <rect x="1" y="6" width="12" height="2" rx="1" fill="#FFFDF5"/>
+            <rect x="1" y="10" width="7" height="2" rx="1" fill="#8AD8AE"/>
+          </svg>
+        </span>
+        <span>김진혁</span>
+        <span class="brand-sub">현장에서 답을 찾는 F&amp;B 마케터</span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="주요 섹션 내비게이션">
+        <a href="#profile">소개</a>
+        <a href="#overview">주요 성과</a>
+        <a href="#projects">프로젝트 12</a>
+        <a href="#automation">자동화·AI</a>
+        <a href="#timeline">월별 기록</a>
+        <a class="nav-cta" href="#contact">함께하기</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="메뉴 열기">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M3 5H15M3 9H15M3 13H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="section-label">현장을 뛰는 외식 프랜차이즈 마케터 · 김진혁</span>
+          <h1 id="heroTitle">현장과 숫자를 함께 챙기는 마케터 김진혁입니다.</h1>
+          <p class="hero-byline"><strong>김진혁</strong> · JFC 마케팅팀 대리/팀장 · 총 경력 4년 8개월</p>
+          <p class="hero-lead">
+            신규 매장 오픈 코칭부터 가맹 퍼널, 자사 웹 이관, AI 업무 도구까지 직접 발로 뛰며 만든 2026년 12가지 기록입니다.
+          </p>
+          <ul class="brand-strip" aria-label="운영 지원 브랜드">
+            <li class="brand-pill">무시로감자탕</li>
+            <li class="brand-pill">자연정가 양평해장국</li>
+            <li class="brand-pill">쌩메구로</li>
+            <li class="brand-pill">만인국밥</li>
+          </ul>
+          <p class="hero-meta">2026. 01 – 11 · 프로젝트 12건 · B2C 매장 · B2B 가맹 · AI 자동화</p>
+          <div class="hero-actions">
+            <a class="btn" href="#projects">프로젝트 12건 보기</a>
+            <a class="btn btn-secondary" href="#contact">협업 문의</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="브랜드 주요 비주얼 미리보기">
+          <div class="hero-stage">
+            <img id="heroStageImg" src="img/sg_edu_coach.jpg" alt="무시로감자탕 대전 송강점 예비 점주와 1:1 오픈마케팅 코칭 중인 김진혁" width="2000" height="1333" style="object-position: 55% 22%;">
+          </div>
+          <div class="hero-stage-bar">
+            <p class="hero-stage-caption">
+              <strong id="heroStageBrand">현장 코칭 · 무시로감자탕</strong>
+              <span id="heroStageCaption">신규 가맹점 1:1 오픈마케팅 실전 코칭 (송강점 예비 점주)</span>
+            </p>
+            <button type="button" class="btn btn-secondary btn-sm" id="heroStageZoom" aria-label="현재 대표 이미지 크게 보기">
+              크게 보기
+            </button>
+          </div>
+          <div class="hero-thumbs" id="heroThumbs" aria-label="브랜드 대표 이미지 선택"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROFILE / ABOUT ================= -->
+    <section class="section section-sand section-border" id="profile" aria-labelledby="profileTitle">
+      <div class="container">
+        <div class="profile-grid" id="profileGrid">
+          <div class="profile-bio">
+            <div class="profile-identity">
+              <div class="profile-identity-text">
+                <span class="section-label" id="profileLabel">김진혁 소개 · 걸어온 길</span>
+                <p class="profile-role-line" id="profileRoleLine">김진혁 · JFC 본사 마케팅팀 대리/팀장 · 총 경력 4년 8개월</p>
+                <h2 id="profileTitle">기획만 하지 않고, 매장에서 점주님과 함께 부딪히며 직접 만듭니다</h2>
+              </div>
+            </div>
+            <div class="profile-paragraphs" id="profileParagraphs"></div>
+            <div class="profile-links" id="profileLinks"></div>
+          </div>
+          <div class="profile-spec" id="profileSpec"></div>
+        </div>
+        <div class="profile-field-strip" id="profileFieldStrip" aria-label="현장 활동 및 가맹점 교육 사진"></div>
+        <div class="workstyle-card" id="profileWorkstyle"></div>
+      </div>
+    </section>
+
+    <!-- ================= OVERVIEW ================= -->
+    <section class="section section-border" id="overview" aria-labelledby="overviewTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">2026년 한 해의 핵심 성과</span>
+          <h2 id="overviewTitle">기획하고, 매장에서 부딪히고, 숫자로 확인한 1년의 기록</h2>
+          <p class="section-lead">
+            단발성 광고에 그치지 않고 매장 매출(B2C), 가맹 모집(B2B), 자사 홈페이지·자동화 도구가 서로 맞물려 돌아가도록 하나씩 직접 챙겼습니다.
+          </p>
+        </div>
+
+        <div class="kpi-strip" id="overviewKpis"></div>
+        <div class="pillars-grid" id="overviewPillars"></div>
+        <p class="source-footnote" id="overviewFootnote"></p>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section section-sand section-border" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">열두 가지 실전 프로젝트</span>
+          <h2 id="projectsTitle">브랜드별 고민과 해결 과정, 하나씩 편하게 둘러보세요</h2>
+          <p class="section-lead">
+            궁금한 분야를 골라 보거나 카드를 누르면 어떤 고민에서 출발해 어떻게 풀었는지, 실제 숫자와 현장 화면·참고 기준까지 함께 보실 수 있습니다.
+          </p>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="filter-group" id="projectFilterGroup" role="group" aria-label="프로젝트 카테고리 필터"></div>
+          <p class="filter-status" id="projectFilterStatus" role="status" aria-live="polite">12개 프로젝트 표시 중</p>
+        </div>
+
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= SYSTEMS & AI ================= -->
+    <section class="section section-dark" id="automation" aria-labelledby="automationTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">팀을 돕는 시스템 · AI 도구</span>
+          <h2 id="automationTitle">반복 작업은 도구에 맡기고, 사람은 판단과 현장에 집중합니다</h2>
+          <p class="section-lead">
+            예비창업자 시식회 모객 퍼널(P08), 조리교육영상 편집 자동화(P10), 추가 비용 0원 사내 AI 도구(P11)까지 현장에서 바로 쓰고 있는 세 가지 방식을 담았습니다.
+          </p>
+        </div>
+
+        <div class="auto-tabs" id="autoTabList" role="tablist" aria-label="AI·자동화 사례 선택"></div>
+        <div id="autoPanelWrap"></div>
+      </div>
+    </section>
+
+    <!-- ================= TIMELINE ================= -->
+    <section class="section" id="timeline" aria-labelledby="timelineTitle">
+      <div class="container timeline-layout">
+        <div class="timeline-aside">
+          <span class="section-label">2026 월별 기록</span>
+          <h2 id="timelineTitle">1월부터 11월까지 차곡차곡 쌓아 온 실행의 흐름</h2>
+          <p>월을 눌러 상세 내용을 살펴보거나 전체를 한 번에 펼칠 수 있습니다. 3~10월 항목은 주간보고 원본 화면에서 확인한 기록입니다.</p>
+          <button type="button" class="btn btn-secondary btn-sm timeline-toggle-btn" id="timelineToggleAll" aria-expanded="true">
+            전체 접기
+          </button>
+        </div>
+        <div class="timeline-list" id="timelineList"></div>
+      </div>
+    </section>
+
+    <!-- ================= DECEMBER NEXT ================= -->
+    <section class="section next-band" id="next" aria-labelledby="nextTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">12월 진행 예정</span>
+          <h2 id="nextTitle">연말까지 이어지는 현장 실행 과제</h2>
+          <p class="section-lead">12월에 현장에서 직접 진행하고 결과를 챙기고 있는 온·오프라인 과제들입니다.</p>
+        </div>
+        <div class="next-grid" id="nextGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= PARTNER COLLABORATION ================= -->
+    <section class="section" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">협업 · 파트너십 안내</span>
+          <h2 id="contactTitle">비슷한 고민이 있으시다면 편하게 이야기를 나눠보세요</h2>
+          <p class="section-lead">
+            매장 매출 개선, 가맹 모집 퍼널, 자사 홈페이지 이관·GA4 측정, 업무 자동화 중 필요한 주제를 골라 간단히 정리해 보실 수 있습니다.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>김진혁 · 공식 연락처와 직접 만든 채널</h3>
+            <p>
+              현재 JFC 마케팅팀 업무에 전념 중인 김진혁(과거 Project Soble 운영)이 2026년 직접 실행한 보고서·GA4·POS 기반 기록입니다. 아래 공식 채널로 편히 연락해 주세요.
+            </p>
+            <div class="verified-links">
+              <a class="verified-link-row" id="verifiedEmailLink" href="mailto:dudgur111@naver.com">
+                <div>
+                  <span class="verified-link-label">공식 이메일 (Notion 공개 연락처)</span>
+                  <span class="verified-link-val">dudgur111@naver.com</span>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 3.5H3.5V12.5H12.5V10M9.5 3.5H12.5V6.5M12.5 3.5L7.5 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="verified-link-row" id="verifiedNotionLink" href="https://trusting-tub-0de.notion.site/c681e4bc4a3e4fbf8a28fd00ad5f1ec8" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <span class="verified-link-label">공개 이력서 · 전체 경력 포트폴리오 (Notion)</span>
+                  <span class="verified-link-val">https://trusting-tub-0de.notion.site/<wbr>c681e4bc4a3e4fbf8a28fd00ad5f1ec8</span>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 3.5H3.5V12.5H12.5V10M9.5 3.5H12.5V6.5M12.5 3.5L7.5 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="verified-link-row" id="verifiedGithubLink" href="https://github.com/ADSobleProject" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <span class="verified-link-label">공식 GitHub 조직/계정</span>
+                  <span class="verified-link-val">https://github.com/ADSobleProject</span>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 3.5H3.5V12.5H12.5V10M9.5 3.5H12.5V6.5M12.5 3.5L7.5 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="verified-link-row" id="verifiedRepoLink" href="https://github.com/ADSobleProject/portfolio-2026" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <span class="verified-link-label">쇼케이스 저장소</span>
+                  <span class="verified-link-val">https://github.com/ADSobleProject/<wbr>portfolio-2026</span>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 3.5H3.5V12.5H12.5V10M9.5 3.5H12.5V6.5M12.5 3.5L7.5 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="verified-link-row" id="verifiedProductLink" href="https://adsobleproject.github.io/office-survivor/?v=95" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <span class="verified-link-label">내가 일하는 방식 · 오피스 서바이버 (Office Survivor)</span>
+                  <span class="verified-link-val">https://adsobleproject.github.io/<wbr>office-survivor/?v=95</span>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 3.5H3.5V12.5H12.5V10M9.5 3.5H12.5V6.5M12.5 3.5L7.5 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="brief-builder">
+            <h3>이야기 나눌 내용 간단히 정리하기</h3>
+            <p class="brief-sub">필요한 협업 주제와 범위를 고른 뒤 복사해서 바로 전달하실 수 있습니다.</p>
+
+            <div class="brief-group">
+              <span class="brief-label">1. 주요 관심 영역</span>
+              <div class="brief-chips" id="briefDomains"></div>
+            </div>
+
+            <div class="brief-group">
+              <span class="brief-label">2. 필요한 실행 범위 (복수 선택)</span>
+              <div class="brief-chips" id="briefScopes"></div>
+            </div>
+
+            <div class="brief-group">
+              <label class="brief-label" for="briefMemo">3. 브랜드·매장 수·목표 일정 등 간단 메모 (선택)</label>
+              <textarea class="brief-textarea" id="briefMemo" placeholder="예: 신규 매장 2곳 오픈 마케팅 및 가맹 랜딩 개선 검토 중"></textarea>
+            </div>
+
+            <div class="brief-actions">
+              <button type="button" class="btn" id="copyBriefBtn">협업 브리프 복사</button>
+              <span class="brief-feedback" id="briefFeedback" role="status" aria-live="polite"></span>
+            </div>
+            <pre class="brief-preview" id="briefPreview" hidden></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <noscript>
+      <section class="section container">
+        <h2>2026 마케팅 · 그로스 쇼케이스 안내</h2>
+        <p>JavaScript가 비활성화되어 프로젝트 상세 드로어를 표시할 수 없습니다. 2026년 1월–11월 4개 브랜드(무시로감자탕, 자연정가 양평해장국, 쌩메구로, 만인국밥) 12개 프로젝트가 수록되어 있습니다.</p>
+      </section>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 김진혁 · 유한회사 제이에프씨(JFC) 본사 마케팅팀</p>
+      <p>과거 Project Soble(2024.10–2026.01) 이력 포함 · 이미지 상표·메뉴는 각 브랜드 자산이며, 모든 수치는 주간보고·성과보고 원문 기준입니다.</p>
+      <a class="back-to-top" href="#top">맨 위로</a>
+    </div>
+  </footer>
+
+  <!-- ================= CASE STUDY DETAIL DRAWER ================= -->
+  <div class="drawer-backdrop" id="projectDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerNum" hidden>
+    <div class="drawer-panel">
+      <div class="drawer-topbar">
+        <div class="drawer-top-meta">
+          <span class="drawer-num" id="drawerNum">Project 01 / 12</span>
+          <span class="drawer-brand" id="drawerBrand"></span>
+        </div>
+        <div class="drawer-nav-group">
+          <button type="button" class="icon-btn" id="drawerPrevTop" aria-label="이전 프로젝트">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>이전</span>
+          </button>
+          <button type="button" class="icon-btn" id="drawerNextTop" aria-label="다음 프로젝트">
+            <span>다음</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="drawerClose" aria-label="케이스 스터디 닫기">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="drawer-scroll" id="drawerScroll"></div>
+
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="drawerPrevFoot">이전 프로젝트</button>
+        <button type="button" class="btn btn-sm" id="drawerNextFoot">다음 프로젝트</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= PROJECT-SCOPED LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="이미지 확대 보기" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="이미지 확대 닫기">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+        <path d="M4.5 4.5L13.5 13.5M13.5 4.5L4.5 13.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="이전 이미지">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+        <path d="M11.25 4L6.25 9L11.25 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <div class="lb-stage">
+      <span class="lb-count" id="lbCount">01 / 01</span>
+      <img class="lb-img" id="lbImg" alt="">
+      <p class="lb-caption" id="lbCaption"></p>
+    </div>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="다음 이미지">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+        <path d="M6.75 4L11.75 9L6.75 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
     </button>
   </div>
-</header>
 
-<main id="top">
-  <!-- ================= HERO ================= -->
-  <section class="hero" aria-labelledby="heroTitle">
-    <div class="wrap hero-in">
-      <div class="hero-copy reveal">
-        <p class="kick">2026 MARKETING PORTFOLIO</p>
-        <h1 id="heroTitle">외식 프랜차이즈<br><span>마케팅 1년의 기록</span></h1>
-        <p class="hero-sub">김진혁 · JFC 본사 마케팅팀 대리</p>
-        <ul class="brands">
-          <li>무시로감자탕</li><li>자연정가 양평해장국</li><li>쌩메구로</li><li>만인국밥</li>
-        </ul>
-        <p class="hero-meta">2026. 01 – 11 &nbsp;·&nbsp; 프로젝트 12건 &nbsp;·&nbsp; B2C / B2B / AI·자동화</p>
-        <div class="hero-cta">
-          <a class="btn" href="#overview">한눈에 보기</a>
-          <a class="btn ghost" href="#automation">AI·자동화 쇼케이스</a>
-        </div>
-      </div>
-      <div class="hero-collage reveal" aria-label="대표 이미지">
-        <figure class="shot-fig big">
-  <button type="button" class="shot zoom" data-src="img/sg_neon.jpg" data-cap="송강점 오픈 매장 네온 사인" aria-label="이미지 확대: 송강점 오픈 매장 네온 사인">
-    <img src="img/sg_neon.jpg" alt="송강점 오픈 매장 네온 사인" width="1600" height="1067" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-</figure>
-<figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/mi_bowl.jpg" data-cap="만인국밥 메뉴 촬영" aria-label="이미지 확대: 만인국밥 메뉴 촬영">
-    <img src="img/mi_bowl.jpg" alt="만인국밥 메뉴 촬영" width="1280" height="1600" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-</figure>
-<figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ep04.jpg" data-cap="인스타툰 EP.04 표지" aria-label="이미지 확대: 인스타툰 EP.04 표지">
-    <img src="img/ep04.jpg" alt="인스타툰 EP.04 표지" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-</figure>
-<figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/sk_poster.jpg" data-cap="스꾸타운 축제 제휴 포스터" aria-label="이미지 확대: 스꾸타운 축제 제휴 포스터">
-    <img src="img/sk_poster.jpg" alt="스꾸타운 축제 제휴 포스터" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-</figure>
-<figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/yp_bowl.jpg" data-cap="양평 효자점 플레이스 보정본" aria-label="이미지 확대: 양평 효자점 플레이스 보정본">
-    <img src="img/yp_bowl.jpg" alt="양평 효자점 플레이스 보정본" width="1600" height="1201" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-</figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= OVERVIEW ================= -->
-  <section class="sec" id="overview" aria-labelledby="ovTitle">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="kick">OVERVIEW</p>
-        <h2 id="ovTitle">매장 매출부터 가맹 리드까지,<br>한 사람이 기획·집행·측정을 이어서 맡았습니다</h2>
-        <p class="lead">2026년 1월부터 11월까지 네 개 브랜드의 B2C 매장 매출과 B2B 가맹 리드, 그 아래 인프라를 한 팀에서 담당했습니다.</p>
-      </div>
-      <div class="kpi-grid reveal"><div class="kpi"><b>1,579<small>%</small></b><h3>오픈월 ROAS</h3><p>쌩메구로 성대점<br>마케팅비 281만 원 / 매출 4,436만 원</p></div><div class="kpi"><b>+67.4<small>%</small></b><h3>부송점 매출</h3><p>8월 소주무한 프로모션<br>전년 동월 대비</p></div><div class="kpi"><b>70<small>곳</small></b><h3>플레이스 전수조사</h3><p>양평해장국 가맹점<br>→ 네이버 브랜드관리 승인</p></div><div class="kpi"><b>연 528<small>만 원</small></b><h3>외주비 절감</h3><p>홈페이지 2개 브랜드 자사 이관<br>월 44만 원 → 연 호스팅비만</p></div></div>
-      <div class="caps reveal">
-        <div class="cap"><h3>B2C · 매장 매출</h3><ul><li>신규 매장 오픈 마케팅</li><li>플레이스·당근·인스타 광고 운영</li><li>체험단·인플루언서·이벤트</li></ul></div>
-<div class="cap"><h3>B2B · 가맹 모집</h3><ul><li>가맹 리드 광고와 랜딩</li><li>예비창업자 시식회 퍼널</li><li>인스타툰·숏폼·블로그 SEO</li></ul></div>
-<div class="cap"><h3>인프라 · 팀</h3><ul><li>홈페이지 2곳 자사 이관·GA4·UTM</li><li>AI 업무 자동화 도구 개발</li><li>채용 3명, R&amp;R·온보딩</li></ul></div>
-      </div>
-      <p class="src-foot">※ 수치는 주간보고·성과보고 원문 기준이며, 일부(3~10월 주간보고)는 원본 화면에서 판독했습니다.</p>
-    </div>
-  </section>
-
-  <!-- ================= AI SHOWCASE ================= -->
-  <section class="sec sec-dark" id="automation" aria-labelledby="autoTitle">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="kick">AI · AUTOMATION SHOWCASE</p>
-        <h2 id="autoTitle">입력은 한 번, 반복은 도구가<br>판단은 사람이 합니다</h2>
-        <p class="lead">시식회 퍼널, 조리교육영상 편집, 팀 업무 도구 — 세 가지 모두 <strong>‘입력 → 자동화 파이프라인 → 실제 결과물’</strong>의 같은 구조로 만들었습니다. 탭을 눌러 흐름을 확인하세요.</p>
-      </div>
-      <div class="tabs reveal" role="tablist" aria-label="AI 자동화 사례">
-        <button type="button" class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" tabindex="0"><span class="t-no">CASE 01</span><strong>시식회 모집 퍼널</strong><em>Project 08 · GA4-시트 자동 측정</em></button>
-<button type="button" class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1"><span class="t-no">CASE 02</span><strong>조리교육영상 편집 자동화</strong><em>Project 10 · Premiere Pro + Claude + Python</em></button>
-<button type="button" class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1"><span class="t-no">CASE 03</span><strong>비용 0원 팀 AI 도구</strong><em>Project 11 · 수집기 · 크롬 확장 · 스킬</em></button>
-      </div>
-      <div class="panel-wrap reveal">
-        <div class="panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
-  <div class="panel-grid">
-    <div class="panel-copy">
-      <h3>신청 0건을 데이터로 진단하고,<br>매일 다시 봤습니다</h3>
-      <p class="panel-lead">랜딩·신청폼·UTM을 직접 세팅하고 GA4 수치를 시트에 매일 쌓이게 해, 광고 링크별 전환을 일 단위로 확인했습니다.</p>
-      <ol class="flow"><li><span class="fl">입력</span><span class="ft">랜딩 + 신청폼</span><p>직접 만든 모바일·PC 랜딩. 신청은 시트로 바로 접수되고, 채널마다 UTM 규칙을 통일했습니다.</p></li><li><span class="fl">파이프라인</span><span class="ft">GA4 → 시트</span><p>세션·신청 클릭·전화 클릭 이벤트를 일 단위로 적재해 광고 링크별 전환 표를 만듭니다.</p></li><li><span class="fl">판단</span><span class="ft">예산 재배분</span><p>전환 0건 링크(누적 188세션)를 확인해 예산을 옮기고, 구조 전환안을 제출했습니다.</p></li><li><span class="fl">결과</span><span class="ft">하루 세션 90</span><p>11/24 오픈 후 최고 세션. 같은 날 신청 클릭 9 · 전화 클릭 9를 기록했습니다.</p></li></ol>
-      <div class="mini-kpis"><div><b>90</b><span>11/24 하루 세션</span></div><div><b>9 · 9</b><span>신청·전화 클릭</span></div><div><b>188</b><span>전환 0건 링크 세션</span></div><div><b>13곳</b><span>타사 설명회 조사</span></div></div>
-      
-      <a class="more" href="#p08">프로젝트 08 자세히 보기 <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="panel-media"><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/funnel.png" data-cap="시식회 퍼널 도식 (JFC 마케팅 리포트)" aria-label="이미지 확대: 시식회 퍼널 도식 (JFC 마케팅 리포트)">
-    <img src="img/funnel.png" alt="시식회 퍼널 도식 (JFC 마케팅 리포트)" width="909" height="1287" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>시식회 퍼널 도식 (JFC 마케팅 리포트)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/landing_m.jpg" data-cap="직접 만든 랜딩 (모바일)" aria-label="이미지 확대: 직접 만든 랜딩 (모바일)">
-    <img src="img/landing_m.jpg" alt="직접 만든 랜딩 (모바일)" width="739" height="1600" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>직접 만든 랜딩 (모바일)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/hero.jpg" data-cap="시식회 모집 포스터" aria-label="이미지 확대: 시식회 모집 포스터">
-    <img src="img/hero.jpg" alt="시식회 모집 포스터" width="1080" height="1080" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>시식회 모집 포스터</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/banner_benefit.jpg" data-cap="참석자 혜택 배너" aria-label="이미지 확대: 참석자 혜택 배너">
-    <img src="img/banner_benefit.jpg" alt="참석자 혜택 배너" width="1080" height="1080" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>참석자 혜택 배너</figcaption>
-</figure><p class="panel-note">※ 행사(12/9·12/16) 전이라 참석·상담 결과는 아직 없습니다.</p></div>
-  </div>
-</div>
-<div class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0" hidden>
-  <div class="panel-grid">
-    <div class="panel-copy">
-      <h3>같은 포맷 4편,<br>설정 파일 하나로</h3>
-      <p class="panel-lead">메뉴별 표준 조리 영상을 Premiere Pro와 Claude에 연결해, 자막·모션 제목·로고 엔딩·BGM·확인시트를 한 번에 만드는 파이썬 도구를 만들었습니다.</p>
-      <ol class="flow"><li><span class="fl">입력</span><span class="ft">2차 촬영</span><p>메인캠·서브캠으로 메뉴별 1인분 표준 조리 과정을 촬영하고 조리 매뉴얼을 정리했습니다.</p></li><li><span class="fl">파이프라인</span><span class="ft">Premiere Pro + Claude</span><p>고정 포맷(컷편집·자막·모션 제목·로고 엔딩·BGM)을 자동으로 적용합니다.</p></li><li><span class="fl">산출</span><span class="ft">설정 파일 1개</span><p>자막·제목·BGM과 확인시트를 한 번에 생성하는 파이썬 도구로 묶었습니다.</p></li><li><span class="fl">결과</span><span class="ft">마스터 4편</span><p>뼈해장국 · 들깨소갈비탕 · 무시로해장국 · 황태해장국. 다음 메뉴부터 바로 적용됩니다.</p></li></ol>
-      <div class="mini-kpis"><div><b>4편</b><span>완성 마스터</span></div><div><b>1개</b><span>재사용 도구</span></div><div><b>2차</b><span>메인·서브캠 촬영</span></div><div><b>4종</b><span>메뉴 표준화</span></div></div>
-      
-      <a class="more" href="#p10">프로젝트 10 자세히 보기 <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="panel-media"><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/ct_title.jpg" data-cap="모션 제목 카드" aria-label="이미지 확대: 모션 제목 카드">
-    <img src="img/ct_title.jpg" alt="모션 제목 카드" width="900" height="420" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>모션 제목 카드</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ct_f1.jpg" data-cap="뼈해장국 완성 영상 (조리 준비)" aria-label="이미지 확대: 뼈해장국 완성 영상 (조리 준비)">
-    <img src="img/ct_f1.jpg" alt="뼈해장국 완성 영상 (조리 준비)" width="1920" height="1080" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>뼈해장국 완성 영상 (조리 준비)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ct_check2.jpg" data-cap="들깨소갈비탕 세팅 단계 자막" aria-label="이미지 확대: 들깨소갈비탕 세팅 단계 자막">
-    <img src="img/ct_check2.jpg" alt="들깨소갈비탕 세팅 단계 자막" width="960" height="540" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>들깨소갈비탕 세팅 단계 자막</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ct_f2.jpg" data-cap="무시로해장국 완성 영상 (토핑 단계 자막)" aria-label="이미지 확대: 무시로해장국 완성 영상 (토핑 단계 자막)">
-    <img src="img/ct_f2.jpg" alt="무시로해장국 완성 영상 (토핑 단계 자막)" width="1920" height="1080" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>무시로해장국 완성 영상 (토핑 단계 자막)</figcaption>
-</figure><p class="panel-note">※ 고정 포맷: 컷편집 + 자막 + 모션 제목 + 로고 엔딩 + BGM, 그리고 확인시트.</p></div>
-  </div>
-</div>
-<div class="panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0" hidden>
-  <div class="panel-grid">
-    <div class="panel-copy">
-      <h3>매주 손으로 하던 일을,<br>도구가 대신하게</h3>
-      <p class="panel-lead">카페 보고, 플레이스 진단, 파워컨텐츠 검수, 문서 양식 — 팀이 반복하던 네 가지를 비용 0원 구조의 도구로 바꿨습니다.</p>
-      <ol class="flow"><li><span class="fl">입력</span><span class="ft">반복 업무 4종</span><p>SC팀 카페 업무보고, 가맹점 70곳 플레이스, 파워컨텐츠 사전검수, 팀 표준 문서.</p></li><li><span class="fl">파이프라인</span><span class="ft">수집기 · 확장 · 스킬</span><p>카페 업무보고 수집기 V1→V8.2, 플레이스 진단 크롬 확장, 리뷰 자동답글, 문서 자동화 스킬 3종.</p></li><li><span class="fl">결과</span><span class="ft">팀에 인수인계</span><p>주간보고 초안·전수조사 시트·표준 양식 PDF를 자동 생성하고, 설치 스크립트로 넘겼습니다.</p></li></ol>
-      <div class="mini-kpis"><div><b>4종</b><span>업무 도구</span></div><div><b>V1→V8.2</b><span>2주 개선</span></div><div><b>70곳</b><span>진단 확장 사용</span></div><div><b>0원</b><span>도구 비용</span></div></div>
-      <div class="tool-chips"><span>카페 업무보고 수집기</span><span>플레이스 진단 확장</span><span>파워컨텐츠 사전검수</span><span>리뷰 자동답글</span><span>문서 자동화 스킬 3종</span></div>
-      <a class="more" href="#p11">프로젝트 11 자세히 보기 <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="panel-media"><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/skill_doc.png" data-cap="스킬로 자동 생성한 팀 표준 양식 보고서" aria-label="이미지 확대: 스킬로 자동 생성한 팀 표준 양식 보고서">
-    <img src="img/skill_doc.png" alt="스킬로 자동 생성한 팀 표준 양식 보고서" width="909" height="1287" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>스킬로 자동 생성한 팀 표준 양식 보고서</figcaption>
-</figure><p class="panel-note">※ 카페 업무보고 수집기 V1→V8.2, 플레이스 진단 확장, 리뷰·문서 도구 모두 사내에서 직접 만든 도구입니다.</p></div>
-  </div>
-</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= PROJECTS ================= -->
-  <section class="sec" id="projects" aria-labelledby="prTitle">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="kick">PROJECTS · 2026. 01 – 11</p>
-        <h2 id="prTitle">열두 개의 프로젝트,<br>네 가지 기준으로 다시 봅니다</h2>
-        <p class="lead">카테고리를 누르면 해당 프로젝트만 남습니다. 카드의 이미지를 누르면 크게 보고, 제목을 누르면 아래 상세로 이동합니다.</p>
-      </div>
-
-      <div class="filter-bar">
-        <div class="filters" role="group" aria-label="프로젝트 카테고리 필터">
-          <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">전체 <span>12</span></button>
-          <button type="button" class="chip" data-filter="b2c" aria-pressed="false">B2C 매장 매출 <span>4</span></button>
-          <button type="button" class="chip" data-filter="b2b" aria-pressed="false">B2B 가맹 리드 <span>5</span></button>
-          <button type="button" class="chip" data-filter="ai" aria-pressed="false">AI·자동화·인프라 <span>6</span></button>
-        </div>
-        <p class="filter-count" id="filterCount" role="status" aria-live="polite">12개 프로젝트</p>
-      </div>
-
-      <div class="card-grid reveal" id="cardGrid">
-<article class="pcard" data-cats="b2c">
-  <button type="button" class="pcard-media zoom" data-src="img/sk_poster.jpg" data-cap="스꾸타운 축제 제휴 방문 혜택 포스터" aria-label="이미지 확대: 스꾸타운 축제 제휴 방문 혜택 포스터">
-  <img src="img/sk_poster.jpg" alt="스꾸타운 축제 제휴 방문 혜택 포스터" width="1080" height="1350" loading="lazy" decoding="async" style="object-position:50% 20%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 01</span><span class="tags"><span class="tag">B2C 매장 매출</span></span></div>
-    <h3><a href="#p01">대학가 신규 매장,<br>오픈부터 비수기까지</a></h3>
-    <p class="pcard-meta">쌩메구로 성균관대역점 · 2026. 04 – 10</p>
-    <p class="pcard-sum">오픈 전 티징부터 종강 비수기 방어, 축제 제휴까지 매장 하나의 1년 마케팅.</p>
-    <ul class="pcard-kpis"><li><b>1,579%</b><span>오픈월 ROAS</span></li><li><b>0→16건</b><span>주간 리뷰</span></li><li><b>+18.7%</b><span>스꾸타운 2일 매출</span></li></ul>
-    <a class="pcard-more" href="#p01">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="b2c">
-  <button type="button" class="pcard-media zoom" data-src="img/exp_card.jpg" data-cap="체험단 모집 카드" aria-label="이미지 확대: 체험단 모집 카드">
-  <img src="img/exp_card.jpg" alt="체험단 모집 카드" width="1080" height="1350" loading="lazy" decoding="async" style="object-position:50% 35%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 02</span><span class="tags"><span class="tag">B2C 매장 매출</span></span></div>
-    <h3><a href="#p02">대행사 없이 만든<br>저비용 콘텐츠 확보 구조</a></h3>
-    <p class="pcard-meta">쌩메구로 · 2026. 03 – 06</p>
-    <p class="pcard-sum">체험단을 직접 모집·운영하고 2차 활용 동의로 리뷰와 광고 소재를 함께 확보.</p>
-    <ul class="pcard-kpis"><li><b>151장</b><span>2차 활용 이미지</span></li><li><b>7.5만</b><span>인플루언서 조회</span></li><li><b>372원</b><span>프로필 방문당 비용</span></li></ul>
-    <a class="pcard-more" href="#p02">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="b2c">
-  <button type="button" class="pcard-media zoom" data-src="img/soju_web.jpg" data-cap="무시로 소주무한 웹 배너" aria-label="이미지 확대: 무시로 소주무한 웹 배너">
-  <img src="img/soju_web.jpg" alt="무시로 소주무한 웹 배너" width="1134" height="1417" loading="lazy" decoding="async" style="object-position:50% 20%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 03</span><span class="tags"><span class="tag">B2C 매장 매출</span></span></div>
-    <h3><a href="#p03">8월 소주무한 프로모션<br>온라인 집행 총괄</a></h3>
-    <p class="pcard-meta">무시로감자탕 · 양평해장국 직영점 · 2026. 07 – 08</p>
-    <p class="pcard-sum">예산 80만 원 기안부터 채널 세팅·현장 점검·매출 비교까지 온라인 집행 총괄.</p>
-    <ul class="pcard-kpis"><li><b>+67.4%</b><span>부송점 8월 매출</span></li><li><b>+7.8%</b><span>효자점 8월 매출</span></li><li><b>106원</b><span>플레이스 CPC</span></li></ul>
-    <a class="pcard-more" href="#p03">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="b2c b2b">
-  <button type="button" class="pcard-media zoom" data-src="img/sg_out.jpg" data-cap="송강점 오픈 촬영 (보정본)" aria-label="이미지 확대: 송강점 오픈 촬영 (보정본)">
-  <img src="img/sg_out.jpg" alt="송강점 오픈 촬영 (보정본)" width="1600" height="1073" loading="lazy" decoding="async" style="object-position:50% 50%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 04</span><span class="tags"><span class="tag">B2C 매장 매출</span><span class="tag">B2B 가맹 리드</span></span></div>
-    <h3><a href="#p04">가맹점 오픈 마케팅 지원과<br>쿠폰 발송 플로우 표준화</a></h3>
-    <p class="pcard-meta">무시로감자탕 대전 송강점 외 가맹점 · 2026. 07 – 11</p>
-    <p class="pcard-sum">대전 첫 매장 송강점 외 신규 가맹점 9곳의 플레이스·당근 세팅, 촬영, 점주 교육 지원.</p>
-    <ul class="pcard-kpis"><li><b>16,420</b><span>오픈 이벤트 조회</span></li><li><b>80%</b><span>쿠폰 즉시 발급</span></li><li><b>1–4위</b><span>블로그탭</span></li></ul>
-    <a class="pcard-more" href="#p04">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="b2b ai">
-  <div class="pcard-media pcard-chart" aria-hidden="true"><p class="mc-title">진단 결과 · 70곳 중</p><div class="mc-row">상호에 '자연정가' 미표기<b>77%</b><div class="mc-bar"><i class="hot" style="width:77%"></i></div></div><div class="mc-row">외부 채널 링크 없음<b>81%</b><div class="mc-bar"><i class="hot" style="width:81%"></i></div></div><div class="mc-row">전화번호 미등록<b>7%</b><div class="mc-bar"><i style="width:7%"></i></div></div></div>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 05</span><span class="tags"><span class="tag">B2B 가맹 리드</span><span class="tag">AI·자동화·인프라</span></span></div>
-    <h3><a href="#p05">가맹점 70곳<br>네이버 플레이스 전수조사</a></h3>
-    <p class="pcard-meta">자연정가 양평해장국 · 2026. 09 – 11</p>
-    <p class="pcard-sum">전국 70곳을 진단해 브랜드가 검색에서 흩어지는 원인을 수치로 보여 주고 브랜드관리 승인까지.</p>
-    <ul class="pcard-kpis"><li><b>70곳</b><span>플레이스 전수조사</span></li><li><b>10/26</b><span>브랜드관리 승인</span></li><li><b>56%</b><span>대조군도 채널 부재</span></li></ul>
-    <a class="pcard-more" href="#p05">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="b2b">
-  <button type="button" class="pcard-media zoom" data-src="img/uppi_pv.jpg" data-cap="신규 가맹 랜딩 페이지와 한 달 페이지뷰 2,086 (5/4 기준)" aria-label="이미지 확대: 신규 가맹 랜딩 페이지와 한 달 페이지뷰 2,086 (5/4 기준)">
-  <img src="img/uppi_pv.jpg" alt="신규 가맹 랜딩 페이지와 한 달 페이지뷰 2,086 (5/4 기준)" width="1600" height="769" loading="lazy" decoding="async" style="object-position:50% 0%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 06</span><span class="tags"><span class="tag">B2B 가맹 리드</span></span></div>
-    <h3><a href="#p06">클릭은 나는데 문의가 없다,<br>전환 0건의 원인 찾기</a></h3>
-    <p class="pcard-meta">무시로감자탕 가맹 모집 · 2026. 01 – 07</p>
-    <p class="pcard-sum">홈페이지 기준선(월 방문 약 100, 가맹문의 0)을 잡고 채널별 클릭과 전환을 분리해 진단.</p>
-    <ul class="pcard-kpis"><li><b>3.02%</b><span>GDN CTR</span></li><li><b>5건</b><span>하루 수집 DB</span></li><li><b>1만+</b><span>유튜브 조회</span></li></ul>
-    <a class="pcard-more" href="#p06">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="ai">
-  <button type="button" class="pcard-media zoom" data-src="img/web_main.jpg" data-cap="이관 완료 후 musiro.kr 메인" aria-label="이미지 확대: 이관 완료 후 musiro.kr 메인">
-  <img src="img/web_main.jpg" alt="이관 완료 후 musiro.kr 메인" width="1600" height="859" loading="lazy" decoding="async" style="object-position:50% 0%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 07</span><span class="tags"><span class="tag">AI·자동화·인프라</span></span></div>
-    <h3><a href="#p07">홈페이지 2곳을 자사로 옮기고<br>측정 체계를 새로 깔았습니다</a></h3>
-    <p class="pcard-meta">무시로감자탕 · 양평해장국 · 2026. 09 – 11</p>
-    <p class="pcard-sum">월 44만 원 외주 유지보수 구조를 근거로 2개 브랜드 홈페이지를 자사 이관, GA4·UTM까지 연결.</p>
-    <ul class="pcard-kpis"><li><b>연 528만 원</b><span>외주비 절감</span></li><li><b>120만 원</b><span>이관 비용</span></li><li><b>2 = 2</b><span>전환 집계</span></li></ul>
-    <a class="pcard-more" href="#p07">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="b2b ai">
-  <button type="button" class="pcard-media zoom" data-src="img/landing_m.jpg" data-cap="직접 만든 시식회 랜딩 (모바일)" aria-label="이미지 확대: 직접 만든 시식회 랜딩 (모바일)">
-  <img src="img/landing_m.jpg" alt="직접 만든 시식회 랜딩 (모바일)" width="739" height="1600" loading="lazy" decoding="async" style="object-position:50% 0%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 08</span><span class="tags"><span class="tag">B2B 가맹 리드</span><span class="tag">AI·자동화·인프라</span></span></div>
-    <h3><a href="#p08">시식회 모집 퍼널을<br>직접 만들고 매일 측정</a></h3>
-    <p class="pcard-meta">무시로감자탕 대전 예비창업자 시식회 · 2026. 10 – 진행 중</p>
-    <p class="pcard-sum">랜딩·신청폼을 직접 만들고 GA4 수치를 매일 시트에 쌓아 링크별 전환을 일 단위로 측정.</p>
-    <ul class="pcard-kpis"><li><b>90</b><span>하루 랜딩 세션</span></li><li><b>9 · 9</b><span>신청·전화 클릭</span></li><li><b>188세션</b><span>전환 0건 링크</span></li></ul>
-    <a class="pcard-more" href="#p08">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="b2b">
-  <button type="button" class="pcard-media zoom" data-src="img/ep04.jpg" data-cap="인스타툰 EP.04 표지" aria-label="이미지 확대: 인스타툰 EP.04 표지">
-  <img src="img/ep04.jpg" alt="인스타툰 EP.04 표지" width="1080" height="1350" loading="lazy" decoding="async" style="object-position:50% 20%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 09</span><span class="tags"><span class="tag">B2B 가맹 리드</span></span></div>
-    <h3><a href="#p09">인스타툰 「사장님 되기 전에」<br>시리즈와 숏폼</a></h3>
-    <p class="pcard-meta">무시로감자탕 가맹 콘텐츠 · 2026. 11</p>
-    <p class="pcard-sum">캐릭터와 8장 캐러셀 포맷을 고정해 인스타툰 6편, 숏폼 5편, 블로그 키워드 29개를 운영.</p>
-    <ul class="pcard-kpis"><li><b>6편</b><span>인스타툰</span></li><li><b>5편</b><span>숏폼</span></li><li><b>29개</b><span>SEO 키워드</span></li></ul>
-    <a class="pcard-more" href="#p09">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="ai">
-  <button type="button" class="pcard-media zoom" data-src="img/ct_f1.jpg" data-cap="뼈해장국 조리교육영상 프레임" aria-label="이미지 확대: 뼈해장국 조리교육영상 프레임">
-  <img src="img/ct_f1.jpg" alt="뼈해장국 조리교육영상 프레임" width="1920" height="1080" loading="lazy" decoding="async" style="object-position:50% 50%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 10</span><span class="tags"><span class="tag">AI·자동화·인프라</span></span></div>
-    <h3><a href="#p10">가맹점 조리교육영상과<br>편집 자동화 도구</a></h3>
-    <p class="pcard-meta">무시로감자탕 가맹점 교육 · 2026. 10 – 11</p>
-    <p class="pcard-sum">메뉴별 표준 조리 영상을 기획·촬영하고, 같은 포맷 반복 편집을 설정 파일 하나로 자동화.</p>
-    <ul class="pcard-kpis"><li><b>4편</b><span>완성 마스터</span></li><li><b>1개</b><span>자동화 도구</span></li><li><b>2차</b><span>메인·서브캠 촬영</span></li></ul>
-    <a class="pcard-more" href="#p10">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="ai">
-  <button type="button" class="pcard-media zoom" data-src="img/skill_doc.png" data-cap="스킬로 자동 생성한 팀 표준 양식 보고서" aria-label="이미지 확대: 스킬로 자동 생성한 팀 표준 양식 보고서">
-  <img src="img/skill_doc.png" alt="스킬로 자동 생성한 팀 표준 양식 보고서" width="909" height="1287" loading="lazy" decoding="async" style="object-position:50% 0%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 11</span><span class="tags"><span class="tag">AI·자동화·인프라</span></span></div>
-    <h3><a href="#p11">반복 업무를 줄이는<br>AI 업무 도구</a></h3>
-    <p class="pcard-meta">팀 공통 · 2026. 09 – 11</p>
-    <p class="pcard-sum">카페 보고 수집기, 플레이스 진단 확장, 리뷰 도구, 문서 자동화 스킬 3종을 비용 0원으로 제작.</p>
-    <ul class="pcard-kpis"><li><b>4종</b><span>업무 도구</span></li><li><b>V1→V8.2</b><span>수집기 개선</span></li><li><b>70곳</b><span>진단 확장</span></li></ul>
-    <a class="pcard-more" href="#p11">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-<article class="pcard" data-cats="ai">
-  <button type="button" class="pcard-media zoom" data-src="img/mi_suyuk.jpg" data-cap="만인국밥 메뉴 촬영" aria-label="이미지 확대: 만인국밥 메뉴 촬영">
-  <img src="img/mi_suyuk.jpg" alt="만인국밥 메뉴 촬영" width="1280" height="1600" loading="lazy" decoding="async" style="object-position:50% 45%">
-  <span class="zoom-ico" aria-hidden="true">확대</span>
-</button>
-  <div class="pcard-body">
-    <div class="pcard-top"><span class="num">PROJECT 12</span><span class="tags"><span class="tag">AI·자동화·인프라</span></span></div>
-    <h3><a href="#p12">사진 자산과 팀,<br>마케팅의 기반을 만드는 일</a></h3>
-    <p class="pcard-meta">촬영 · 디자인 관리 · 팀 운영 · 연중</p>
-    <p class="pcard-sum">4개 브랜드 촬영, 디자인 발주 53건, 채용 3명, 팀 R&R·KPI 프레임까지 기반을 관리.</p>
-    <ul class="pcard-kpis"><li><b>53건</b><span>디자인 발주</span></li><li><b>3명</b><span>채용</span></li><li><b>85%</b><span>팀 업무 완료율</span></li></ul>
-    <a class="pcard-more" href="#p12">자세히 보기 <span aria-hidden="true">→</span></a>
-  </div>
-</article>
-      </div>
-      <p class="filter-empty" id="filterEmpty" hidden>해당 카테고리의 프로젝트가 없습니다.</p>
-
-      <div class="detail-list" id="detailList">
-<article class="pdetail" id="p01" data-cats="b2c" aria-labelledby="p01t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">01</span>
-    <p class="kick">PROJECT 01 · 쌩메구로 성균관대역점 · 2026. 04 – 10</p>
-    <h3 id="p01t">대학가 신규 매장,<br>오픈부터 비수기까지</h3>
-    <p class="lead">오픈 전 티징부터 종강 비수기 방어, 축제 제휴까지 매장 하나의 1년 마케팅을 맡았습니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>한 일</h4><ul><li>사전 티징 광고, 성대 곳곳에 식사권을 숨긴 '보물찾기' 이벤트</li><li>플레이스·파워링크·당근 광고 세팅과 일 단위 입찰 관리</li><li>리뷰이벤트 개편, 당근 단골쿠폰, 네이버 예약 도입</li><li>예산 축소 영향 분석, 축제 '스꾸타운' 제휴 프로모션</li></ul></div>
-      
-      <div class="kpis k4"><div class="kpi"><b>1,579<small>%</small></b><span>오픈월 ROAS<br>(오픈 효과 포함)</span></div><div class="kpi"><b>0→16<small>건</small></b><span>리뷰이벤트 개편 후<br>주간 리뷰</span></div><div class="kpi"><b>+18.7<small>%</small></b><span>스꾸타운 2일 매출<br>광고비 3만 원</span></div><div class="kpi"><b>-23<small>%</small></b><span>플레이스 예산 축소 후<br>주간 매출 (근거 자료화)</span></div></div>
-      <p class="note">※ 출처: 5월 성대점 마케팅 성과보고, 6월 5주차·7/14 주간보고, 10/6 주간보고. ROAS는 보고서에 '초기 오픈 효과 결합'으로 명시.</p>
-    </div>
-    <div class="gal g2"><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/sk_poster.jpg" data-cap="스꾸타운 축제 제휴 방문 혜택 포스터" aria-label="이미지 확대: 스꾸타운 축제 제휴 방문 혜택 포스터">
-    <img src="img/sk_poster.jpg" alt="스꾸타운 축제 제휴 방문 혜택 포스터" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>스꾸타운 축제 제휴 방문 혜택 포스터</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/sk_card.jpg" data-cap="주문 금액별 혜택 카드" aria-label="이미지 확대: 주문 금액별 혜택 카드">
-    <img src="img/sk_card.jpg" alt="주문 금액별 혜택 카드" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>주문 금액별 혜택 카드</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/searchad.jpg" data-cap="&#x27;율전동술집&#x27; 검색광고 1순위 노출" aria-label="이미지 확대: &#x27;율전동술집&#x27; 검색광고 1순위 노출">
-    <img src="img/searchad.jpg" alt="&#x27;율전동술집&#x27; 검색광고 1순위 노출" width="728" height="660" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>'율전동술집' 검색광고 1순위 노출</figcaption>
-</figure></div>
-  </div>
-</article>
-<article class="pdetail" id="p02" data-cats="b2c" aria-labelledby="p02t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">02</span>
-    <p class="kick">PROJECT 02 · 쌩메구로 · 2026. 03 – 06</p>
-    <h3 id="p02t">대행사 없이 만든<br>저비용 콘텐츠 확보 구조</h3>
-    <p class="lead">체험단을 직접 모집·운영하고, 2차 활용 동의를 필수 조건으로 넣어 리뷰와 함께 광고 소재까지 확보했습니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>한 일</h4><ul><li>인스타 모집 광고 → 네이버폼 예약 → 리마인드·촬영 가이드</li><li>인플루언서 리스트업·시딩 DM·협업 가이드라인 작성</li><li>효자점 이벤트별 광고효율 비교분석표 직접 설계(우수/보통/저조 기준)</li></ul></div>
-      
-      <div class="kpis k3"><div class="kpi"><b>151<small>장</small></b><span>체험단 총 29.6만 원으로 확보한<br>2차 활용 이미지 (장당 약 1,961원)</span></div><div class="kpi"><b>7.5<small>만</small></b><span>인플루언서 영상 조회<br>매장 팔로워 +36</span></div><div class="kpi"><b>372<small>원</small></b><span>효자점 친구태그 이벤트<br>프로필 방문당 비용(최우수)</span></div></div>
-      <p class="note">※ 출처: 4월5월 성과분석.docx, 5월 3주차 주간회의, ++2026_광고효율_비교분석표.xlsx. 효자점 팔로워 71→106명(3월 목표 100명 달성).</p>
-    </div>
-    <div class="gal g2"><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/exp_card.jpg" data-cap="체험단 모집 카드" aria-label="이미지 확대: 체험단 모집 카드">
-    <img src="img/exp_card.jpg" alt="체험단 모집 카드" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>체험단 모집 카드</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/exp_card2.jpg" data-cap="블로그 체험단 모집 카드 (4/27–5/1)" aria-label="이미지 확대: 블로그 체험단 모집 카드 (4/27–5/1)">
-    <img src="img/exp_card2.jpg" alt="블로그 체험단 모집 카드 (4/27–5/1)" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>블로그 체험단 모집 카드 (4/27–5/1)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/chicken.jpg" data-cap="효자점 인스타 이벤트" aria-label="이미지 확대: 효자점 인스타 이벤트">
-    <img src="img/chicken.jpg" alt="효자점 인스타 이벤트" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>효자점 인스타 이벤트</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/coupon.jpg" data-cap="인플루언서 이벤트 식사권" aria-label="이미지 확대: 인플루언서 이벤트 식사권">
-    <img src="img/coupon.jpg" alt="인플루언서 이벤트 식사권" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>인플루언서 이벤트 식사권</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/clip.jpg" data-cap="인플루언서 클립 검색 노출" aria-label="이미지 확대: 인플루언서 클립 검색 노출">
-    <img src="img/clip.jpg" alt="인플루언서 클립 검색 노출" width="770" height="748" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>인플루언서 클립 검색 노출</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/sm_menu.jpg" data-cap="효자점 4월 신메뉴 세트 할인 배너" aria-label="이미지 확대: 효자점 4월 신메뉴 세트 할인 배너">
-    <img src="img/sm_menu.jpg" alt="효자점 4월 신메뉴 세트 할인 배너" width="366" height="1075" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>효자점 4월 신메뉴 세트 할인 배너</figcaption>
-</figure></div>
-  </div>
-</article>
-<article class="pdetail" id="p03" data-cats="b2c" aria-labelledby="p03t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">03</span>
-    <p class="kick">PROJECT 03 · 무시로감자탕 · 양평해장국 직영점 · 2026. 07 – 08</p>
-    <h3 id="p03t">8월 소주무한 프로모션<br>온라인 집행 총괄</h3>
-    <p class="lead">SC팀 매장 프로모션에 맞춰 기안(예산 80만 원)부터 채널 세팅·현장 점검·매출 비교까지 맡았습니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>한 일</h4><ul><li>당근 소식탭·웹사이트 광고, 메타, 플레이스 광고 세팅·집행</li><li>인스타 이벤트 카드·웹 배너·하이오더 배너 제작</li><li>온라인 세팅 체크리스트, 오프라인 현장 점검 리스트 작성</li></ul></div>
-      
-      <div class="kpis k4"><div class="kpi"><b>+67.4<small>%</small></b><span>부송점 8월 매출<br>전년 동월 대비</span></div><div class="kpi"><b>+7.8<small>%</small></b><span>효자점 8월 매출<br>전년 동월 대비</span></div><div class="kpi"><b>106<small>원</small></b><span>플레이스 광고 CPC<br>클릭 282</span></div><div class="kpi"><b>1.2<small>만</small></b><span>이벤트 게시물 조회<br>공유 268</span></div></div>
-      <p class="note">※ 출처: 8/31 주간보고(POS 비교), 8/1~7 광고 관리 화면. 매출 증가에는 신메뉴 등 다른 요인이 섞여 있어 마케팅 기여분만 분리되지는 않습니다.</p>
-    </div>
-    <div class="gal g3"><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/soju_web.jpg" data-cap="무시로 소주무한 웹 배너" aria-label="이미지 확대: 무시로 소주무한 웹 배너">
-    <img src="img/soju_web.jpg" alt="무시로 소주무한 웹 배너" width="1134" height="1417" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>무시로 소주무한 웹 배너</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/soju_ms.jpg" data-cap="소주무한 인스타 카드뉴스" aria-label="이미지 확대: 소주무한 인스타 카드뉴스">
-    <img src="img/soju_ms.jpg" alt="소주무한 인스타 카드뉴스" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>소주무한 인스타 카드뉴스</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/dj4.jpg" data-cap="송강점 오픈 연계 소주무한 포스터" aria-label="이미지 확대: 송강점 오픈 연계 소주무한 포스터">
-    <img src="img/dj4.jpg" alt="송강점 오픈 연계 소주무한 포스터" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>송강점 오픈 연계 소주무한 포스터</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/placead.jpg" data-cap="플레이스 광고 캠페인 성과 화면 (8/1~7)" aria-label="이미지 확대: 플레이스 광고 캠페인 성과 화면 (8/1~7)">
-    <img src="img/placead.jpg" alt="플레이스 광고 캠페인 성과 화면 (8/1~7)" width="1600" height="775" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>플레이스 광고 캠페인 성과 화면 (8/1~7)</figcaption>
-</figure></div>
-  </div>
-</article>
-<article class="pdetail" id="p04" data-cats="b2c b2b" aria-labelledby="p04t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">04</span>
-    <p class="kick">PROJECT 04 · 무시로감자탕 대전 송강점 외 가맹점 · 2026. 07 – 11</p>
-    <h3 id="p04t">가맹점 오픈 마케팅 지원과<br>쿠폰 발송 플로우 표준화</h3>
-    <p class="lead">대전 첫 매장 송강점을 비롯해 신규 가맹점 9곳의 플레이스 등록·당근 세팅·촬영·점주 교육을 지원했습니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>한 일</h4><ul><li>'대전 상륙! 지점명 맞히기' 인스타 이벤트, 메뉴판 시안</li><li>당첨자 쿠폰을 카톡 채널로 받게 하는 4단계 플로우 설계(유료 알림톡 없이)</li><li>오픈 촬영 488컷 → 셀렉 49 → 보정 10, 점주 마케팅 교육</li></ul></div>
-      
-      <div class="kpis k4"><div class="kpi"><b>16,420</b><span>오픈 이벤트 조회<br>팔로우 +40</span></div><div class="kpi"><b>80<small>%</small></b><span>당첨자 쿠폰 즉시 발급<br>(5명 중 4명)</span></div><div class="kpi"><b>0<small>건</small></b><span>부정 발급<br>외부 링크 유출</span></div><div class="kpi"><b>1–4<small>위</small></b><span>'송강동감자탕'<br>블로그탭 (체험단)</span></div></div>
-      <p class="note">※ 출처: 10/19·10/12 주간보고, 카카오채널 쿠폰 발송 플로우 가이드.</p>
-    </div>
-    <div class="gal g2"><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/sg_out.jpg" data-cap="송강점 오픈 촬영 (보정본)" aria-label="이미지 확대: 송강점 오픈 촬영 (보정본)">
-    <img src="img/sg_out.jpg" alt="송강점 오픈 촬영 (보정본)" width="1600" height="1073" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>송강점 오픈 촬영 (보정본)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/dj1.jpg" data-cap="오픈 이벤트 툰" aria-label="이미지 확대: 오픈 이벤트 툰">
-    <img src="img/dj1.jpg" alt="오픈 이벤트 툰" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>오픈 이벤트 툰</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/menuboard.jpg" data-cap="메뉴판 시안" aria-label="이미지 확대: 메뉴판 시안">
-    <img src="img/menuboard.jpg" alt="메뉴판 시안" width="1128" height="1600" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>메뉴판 시안</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/voucher.jpg" data-cap="카톡 채널 교환권" aria-label="이미지 확대: 카톡 채널 교환권">
-    <img src="img/voucher.jpg" alt="카톡 채널 교환권" width="1080" height="1058" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>카톡 채널 교환권</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/kakao_guide.png" data-cap="쿠폰 발송 플로우 가이드" aria-label="이미지 확대: 쿠폰 발송 플로우 가이드">
-    <img src="img/kakao_guide.png" alt="쿠폰 발송 플로우 가이드" width="911" height="1288" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>쿠폰 발송 플로우 가이드</figcaption>
-</figure></div>
-  </div>
-</article>
-<article class="pdetail" id="p05" data-cats="b2b ai" aria-labelledby="p05t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">05</span>
-    <p class="kick">PROJECT 05 · 자연정가 양평해장국 · 2026. 09 – 11</p>
-    <h3 id="p05t">가맹점 70곳<br>네이버 플레이스 전수조사</h3>
-    <p class="lead">전국 가맹점 플레이스를 하나씩 진단해 브랜드가 검색에서 흩어지는 원인을 숫자로 보여 주고, 브랜드관리 승인까지 이어 갔습니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>한 일</h4><ul><li>지점명·대표사진·링크를 시트에 기록하는 크롬 확장 직접 개발</li><li>무시로 9곳을 대조군으로 원인 분석, 전북 권역부터 점주 보완 계획</li><li>네이버 브랜드관리 공문 재신청 → 10/26 승인</li></ul></div>
-      
-      <div class="kpis k2"><div class="kpi"><b>10/26</b><span>'우가양평해장국'<br>네이버 브랜드관리 승인</span></div><div class="kpi"><b>56<small>%</small></b><span>대조군 무시로도<br>외부 채널 부재</span></div></div>
-      <p class="note">※ 출처: 10/12·11/2 주간보고(전수조사 집계표, 9/14~10/8 진단).</p>
-    </div>
-    <div class="chart"><p class="chart-title">진단 결과 · 전국 가맹점 70곳 중</p><div class="chart-row"><div class="cl"><span>상호에 '자연정가' 미표기</span><b>54곳 · 77%</b></div><div class="bar"><i class="hot" style="width:77%"></i></div></div><div class="chart-row"><div class="cl"><span>외부 채널 링크 없음</span><b>57곳 · 81%</b></div><div class="bar"><i class="hot" style="width:81%"></i></div></div><div class="chart-row"><div class="cl"><span>전화번호 미등록</span><b>5곳 · 7%</b></div><div class="bar"><i style="width:7%"></i></div></div></div>
-  </div>
-</article>
-<article class="pdetail" id="p06" data-cats="b2b" aria-labelledby="p06t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">06</span>
-    <p class="kick">PROJECT 06 · 무시로감자탕 가맹 모집 · 2026. 01 – 07</p>
-    <h3 id="p06t">클릭은 나는데 문의가 없다,<br>전환 0건의 원인 찾기</h3>
-    <p class="lead">광고 전 홈페이지 기준선(월 방문 약 100, 가맹문의 0)을 먼저 잡고, 채널별로 클릭과 전환을 나눠 봤습니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>한 일</h4><ul><li>유튜브 가맹 영상 광고 + 고정댓글 리드 마그넷 운영</li><li>GDN 창업·퇴사 관심 타깃 배너 → CTR은 높은데 DB 0건 진단</li><li>팝업과 신규 랜딩 페이지 도입, 수집 DB 대응 프로세스 설계</li></ul></div>
-      
-      <div class="kpis k3"><div class="kpi"><b>3.02<small>%</small></b><span>GDN CTR<br>(DB 0건 → 랜딩 문제로 판단)</span></div><div class="kpi"><b>5<small>건</small></b><span>팝업·신규 페이지 도입 후<br>4/12 하루 수집 DB</span></div><div class="kpi"><b>1<small>만+</small></b><span>유튜브 가맹 영상 조회<br>(3/23 기준)</span></div></div>
-      <p class="note">※ 출처: ++2026_광고효율_비교분석표.xlsx, 4월 3주차 주간회의, 1~3월 방문자수 보고.</p>
-    </div>
-    <div class="gal g2"><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/uppi_pv.jpg" data-cap="신규 가맹 랜딩 페이지와 한 달 페이지뷰 2,086 (5/4 기준)" aria-label="이미지 확대: 신규 가맹 랜딩 페이지와 한 달 페이지뷰 2,086 (5/4 기준)">
-    <img src="img/uppi_pv.jpg" alt="신규 가맹 랜딩 페이지와 한 달 페이지뷰 2,086 (5/4 기준)" width="1600" height="769" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>신규 가맹 랜딩 페이지와 한 달 페이지뷰 2,086 (5/4 기준)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/lead_ad.jpg" data-cap="가맹 모집 당근 광고 소재" aria-label="이미지 확대: 가맹 모집 당근 광고 소재">
-    <img src="img/lead_ad.jpg" alt="가맹 모집 당근 광고 소재" width="1080" height="1080" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>가맹 모집 당근 광고 소재</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/web_banner.jpg" data-cap="홈페이지 &#x27;오픈 행진&#x27; 배너" aria-label="이미지 확대: 홈페이지 &#x27;오픈 행진&#x27; 배너">
-    <img src="img/web_banner.jpg" alt="홈페이지 &#x27;오픈 행진&#x27; 배너" width="634" height="1118" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>홈페이지 '오픈 행진' 배너</figcaption>
-</figure></div>
-  </div>
-</article>
-<article class="pdetail" id="p07" data-cats="ai" aria-labelledby="p07t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">07</span>
-    <p class="kick">PROJECT 07 · 무시로감자탕 · 양평해장국 · 2026. 09 – 11</p>
-    <h3 id="p07t">홈페이지 2곳을 자사로 옮기고<br>측정 체계를 새로 깔았습니다</h3>
-    <p class="lead">12개월 동안 유지보수 요청이 0건인데 월 44만 원이 나가던 구조를 근거로 이관을 기안했습니다. 무시로감자탕과 양평해장국 홈페이지 모두 이관을 마쳐, 지금은 1년 호스팅비 정도만 듭니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>한 일</h4><ul><li>제작계약 조항으로 원본 소스·DB 확보 → 자사 호스팅 이관, 도메인 이전·SSL (무시로 → 양평 순서)</li><li>외주 개발자 관리: 지도·알림톡·우편번호 연동, CMS 기능 추가</li><li>GA4 전환 이벤트·서치어드바이저, 1688-3378 대표번호·ARS, UTM 규칙</li><li>가맹문의 1건을 GA4로 역추적해 유입경로(네이버 검색) 확정</li></ul></div>
-      <div class="ba">
-  <div class="ba-card"><h5>이관 전</h5><p class="ba-big">월 44만 원</p><p>외주사 통합 유지보수<br>소스·관리 권한은 외주사<br>12개월 유지보수 요청 0건</p></div>
-  <div class="ba-arrow" aria-hidden="true">→</div>
-  <div class="ba-card after"><h5>이관 후 · 2개 브랜드</h5><p class="ba-big">연 호스팅비만</p><p>원본 소스·도메인 직접 보유<br>GA4 전환·서치어드바이저 연결<br>수정은 팀이 직접</p></div>
-</div>
-      <div class="kpis k3"><div class="kpi"><b>연 528<small>만 원</small></b><span>없앤 외주 유지보수비<br>(월 44만 원 × 12)</span></div><div class="kpi"><b>120<small>만 원</small></b><span>이관 외주 비용 합계<br>(무시로 40 · 양평 80, 1회)</span></div><div class="kpi"><b>2 = 2</b><span>테스트 문의 2건이<br>전환 2건으로 정확히 집계</span></div></div>
-      <p class="note">※ 출처: 기안서_결재 문서.xlsx(이관 기안·지출결의), 무시로 홈페이지 인수인계자료(11/16), 가맹문의 유입경로 분석(10/13). 이관 후 비용은 호스팅비(무시로 연 16,200원 등)만 발생.</p>
-    </div>
-    <div class="gal g1"><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/web_main.jpg" data-cap="이관 완료 후 musiro.kr 메인" aria-label="이미지 확대: 이관 완료 후 musiro.kr 메인">
-    <img src="img/web_main.jpg" alt="이관 완료 후 musiro.kr 메인" width="1600" height="859" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>이관 완료 후 musiro.kr 메인</figcaption>
-</figure></div>
-  </div>
-</article>
-<article class="pdetail" id="p08" data-cats="b2b ai" aria-labelledby="p08t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">08</span>
-    <p class="kick">PROJECT 08 · 무시로감자탕 대전 예비창업자 시식회 · 2026. 10 – 진행 중</p>
-    <h3 id="p08t">시식회 모집 퍼널을<br>직접 만들고 매일 측정</h3>
-    <p class="lead">랜딩페이지와 신청폼을 직접 만들고, GA4 수치가 매일 시트에 쌓이게 해 광고 링크별 전환을 일 단위로 봤습니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>한 일</h4><ul><li>기획안·기안, 랜딩 제작(신청폼 → 시트 접수 자동화), UTM 통일 규칙</li><li>메타·당근 광고, 배너·포스터·문자 발송표 제작</li><li>초기 신청 0건을 데이터로 진단 → 전환 0건 링크(누적 188세션) 예산 이동, 구조 전환안 제출</li></ul></div>
-      
-      <div class="kpis k3"><div class="kpi"><b>90</b><span>11/24 하루 랜딩 세션<br>(오픈 후 최고)</span></div><div class="kpi"><b>9 · 9</b><span>같은 날 신청 클릭 ·<br>전화 클릭</span></div><div class="kpi"><b>13<small>곳</small></b><span>타사 설명회<br>홍보 채널 조사</span></div></div>
-      <p class="note">※ 출처: 시식회 랜딩 유입분석(11/24·11/25), 11/23 주간회의 시식회 광고성과. 행사(12/9·12/16) 전이라 참석·상담 결과는 아직 없습니다.</p>
-    </div>
-    <div class="gal g2"><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/landing_m.jpg" data-cap="직접 만든 랜딩 (모바일)" aria-label="이미지 확대: 직접 만든 랜딩 (모바일)">
-    <img src="img/landing_m.jpg" alt="직접 만든 랜딩 (모바일)" width="739" height="1600" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>직접 만든 랜딩 (모바일)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/meta_poster.jpg" data-cap="메타 광고 포스터" aria-label="이미지 확대: 메타 광고 포스터">
-    <img src="img/meta_poster.jpg" alt="메타 광고 포스터" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>메타 광고 포스터</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/hero.jpg" data-cap="시식회 모집 포스터" aria-label="이미지 확대: 시식회 모집 포스터">
-    <img src="img/hero.jpg" alt="시식회 모집 포스터" width="1080" height="1080" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>시식회 모집 포스터</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/banner_benefit.jpg" data-cap="참석자 혜택 배너" aria-label="이미지 확대: 참석자 혜택 배너">
-    <img src="img/banner_benefit.jpg" alt="참석자 혜택 배너" width="1080" height="1080" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>참석자 혜택 배너</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/funnel.png" data-cap="시식회 퍼널 도식 (JFC 마케팅 리포트 발췌)" aria-label="이미지 확대: 시식회 퍼널 도식 (JFC 마케팅 리포트 발췌)">
-    <img src="img/funnel.png" alt="시식회 퍼널 도식 (JFC 마케팅 리포트 발췌)" width="909" height="1287" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>시식회 퍼널 도식 (JFC 마케팅 리포트 발췌)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/landing_pc.jpg" data-cap="랜딩 신청폼 (PC)" aria-label="이미지 확대: 랜딩 신청폼 (PC)">
-    <img src="img/landing_pc.jpg" alt="랜딩 신청폼 (PC)" width="1280" height="1100" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>랜딩 신청폼 (PC)</figcaption>
-</figure></div>
-  </div>
-</article>
-<article class="pdetail" id="p09" data-cats="b2b" aria-labelledby="p09t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">09</span>
-    <p class="kick">PROJECT 09 · 무시로감자탕 가맹 콘텐츠 · 2026. 11</p>
-    <h3 id="p09t">인스타툰 「사장님 되기 전에」<br>시리즈와 숏폼</h3>
-    <p class="lead">예비창업자의 걱정을 '확인할 질문'으로 바꿔 주는 연재를 기획했습니다. 캐릭터 '무 사장님'과 8장 캐러셀 형식을 고정해 화마다 빠르게 냅니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>한 일</h4><ul><li>EP.01~06 기획·카피·편집, 화마다 캡션·블로그 원고·DM 문구·UTM QR 묶음</li><li>AI 작화 담당(Antigravity)에 브리프 → 검수하는 제작 파이프라인 구축</li><li>같은 소재로 세로 숏폼 5편(HTML 애니메이션 → MP4) 제작</li><li>대전 창업 키워드 29개 풀, 블로그 순위 트래커·자동 기록</li></ul></div>
-      
-      <div class="kpis k3"><div class="kpi"><b>6<small>편</small></b><span>인스타툰 (주 2~3편)</span></div><div class="kpi"><b>5<small>편</small></b><span>숏폼 (릴스·쇼츠)</span></div><div class="kpi"><b>29<small>개</small></b><span>블로그 SEO 키워드 풀</span></div></div>
-      <p class="note">※ 화별 유입·신청 성과는 아직 집계 전입니다(UTM으로 화별 추적 중).</p>
-    </div>
-    <div class="gal g3"><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ep02.jpg" data-cap="EP.02 표지" aria-label="이미지 확대: EP.02 표지">
-    <img src="img/ep02.jpg" alt="EP.02 표지" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>EP.02 표지</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ep04.jpg" data-cap="EP.04 표지" aria-label="이미지 확대: EP.04 표지">
-    <img src="img/ep04.jpg" alt="EP.04 표지" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>EP.04 표지</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ep06.jpg" data-cap="EP.06 표지" aria-label="이미지 확대: EP.06 표지">
-    <img src="img/ep06.jpg" alt="EP.06 표지" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>EP.06 표지</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ep05_3.jpg" data-cap="EP.05 본문" aria-label="이미지 확대: EP.05 본문">
-    <img src="img/ep05_3.jpg" alt="EP.05 본문" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>EP.05 본문</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/blogcover.jpg" data-cap="블로그 정보성 카드" aria-label="이미지 확대: 블로그 정보성 카드">
-    <img src="img/blogcover.jpg" alt="블로그 정보성 카드" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>블로그 정보성 카드</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/blogcard.jpg" data-cap="설명회 질문 10가지" aria-label="이미지 확대: 설명회 질문 10가지">
-    <img src="img/blogcard.jpg" alt="설명회 질문 10가지" width="1080" height="1350" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>설명회 질문 10가지</figcaption>
-</figure></div>
-  </div>
-</article>
-<article class="pdetail" id="p10" data-cats="ai" aria-labelledby="p10t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">10</span>
-    <p class="kick">PROJECT 10 · 무시로감자탕 가맹점 교육 · 2026. 10 – 11</p>
-    <h3 id="p10t">가맹점 조리교육영상과<br>편집 자동화 도구</h3>
-    <p class="lead">메뉴별 1인분 표준 조리 영상을 기획·촬영하고, 같은 포맷을 반복 편집하는 일을 도구로 만들었습니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>한 일</h4><ul><li>촬영 포맷 기획, 2차례 촬영(메인캠·서브캠), 조리 매뉴얼 정리</li><li>고정 포맷: 컷편집 + 자막 + 모션 제목 + 로고 엔딩 + BGM</li><li>프리미어 Pro와 Claude를 연결해 편집 자동화</li><li>설정 파일 하나로 자막·제목·BGM·확인시트를 만드는 파이썬 도구 제작</li></ul></div>
-      
-      <div class="kpis k2"><div class="kpi"><b>4<small>편</small></b><span>완성 마스터 (뼈해장국 · 들깨소갈비탕<br>· 무시로해장국 · 황태해장국)</span></div><div class="kpi"><b>1<small>개</small></b><span>재사용 가능한 자동화 도구<br>(다음 메뉴부터 바로 적용)</span></div></div>
-      
-    </div>
-    <div class="gal g2"><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/ct_title.jpg" data-cap="모션 제목 카드" aria-label="이미지 확대: 모션 제목 카드">
-    <img src="img/ct_title.jpg" alt="모션 제목 카드" width="900" height="420" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>모션 제목 카드</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ct_f1.jpg" data-cap="뼈해장국 완성 영상 (조리 준비)" aria-label="이미지 확대: 뼈해장국 완성 영상 (조리 준비)">
-    <img src="img/ct_f1.jpg" alt="뼈해장국 완성 영상 (조리 준비)" width="1920" height="1080" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>뼈해장국 완성 영상 (조리 준비)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ct_f2.jpg" data-cap="무시로해장국 완성 영상 (토핑 단계 자막)" aria-label="이미지 확대: 무시로해장국 완성 영상 (토핑 단계 자막)">
-    <img src="img/ct_f2.jpg" alt="무시로해장국 완성 영상 (토핑 단계 자막)" width="1920" height="1080" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>무시로해장국 완성 영상 (토핑 단계 자막)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ct_check.jpg" data-cap="편집 확인용 프레임 시트" aria-label="이미지 확대: 편집 확인용 프레임 시트">
-    <img src="img/ct_check.jpg" alt="편집 확인용 프레임 시트" width="1280" height="720" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>편집 확인용 프레임 시트</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/ct_check2.jpg" data-cap="들깨소갈비탕 세팅 단계 자막" aria-label="이미지 확대: 들깨소갈비탕 세팅 단계 자막">
-    <img src="img/ct_check2.jpg" alt="들깨소갈비탕 세팅 단계 자막" width="960" height="540" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>들깨소갈비탕 세팅 단계 자막</figcaption>
-</figure></div>
-  </div>
-</article>
-<article class="pdetail" id="p11" data-cats="ai" aria-labelledby="p11t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">11</span>
-    <p class="kick">PROJECT 11 · 팀 공통 · 2026. 09 – 11</p>
-    <h3 id="p11t">반복 업무를 줄이는<br>AI 업무 도구</h3>
-    <p class="lead">비용 0원 구조로, 팀이 매주 손으로 하던 일을 도구로 바꿨습니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>만든 것</h4><ul><li><b>카페 업무보고 요약 수집기</b> — SC팀 보고를 인원별로 요약해 시트에 쌓고 주간보고 초안까지 (2주 동안 V1→V8.2)</li><li><b>플레이스 진단 기록기</b> — 가맹점 70곳 전수조사에 사용한 크롬 확장</li><li><b>파워컨텐츠 사전검수 체커</b>, 리뷰 자동답글 프로그램</li><li><b>팀 문서 자동화 스킬 3종</b> — 표준 양식 보고서 PDF, 자료 교차 조회, 업무현황 리포트 + 설치 스크립트로 인수인계</li></ul></div>
-      
-      <div class="kpis k3"><div class="kpi"><b>4<small>종</small></b><span>팀 업무 도구<br>(비용 0원 구조)</span></div><div class="kpi"><b>V1→V8.2</b><span>카페 업무보고 수집기<br>2주 동안 개선</span></div><div class="kpi"><b>70<small>곳</small></b><span>플레이스 진단 확장<br>전수조사에 사용</span></div></div>
-      
-    </div>
-    <div class="gal g1"><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/skill_doc.png" data-cap="스킬로 자동 생성한 팀 표준 양식 보고서 예시" aria-label="이미지 확대: 스킬로 자동 생성한 팀 표준 양식 보고서 예시">
-    <img src="img/skill_doc.png" alt="스킬로 자동 생성한 팀 표준 양식 보고서 예시" width="909" height="1287" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>스킬로 자동 생성한 팀 표준 양식 보고서 예시</figcaption>
-</figure></div>
-  </div>
-</article>
-<article class="pdetail" id="p12" data-cats="ai" aria-labelledby="p12t">
-  <header class="pdetail-head">
-    <span class="pdetail-no" aria-hidden="true">12</span>
-    <p class="kick">PROJECT 12 · 촬영 · 디자인 관리 · 팀 운영 · 연중</p>
-    <h3 id="p12t">사진 자산과 팀,<br>마케팅의 기반을 만드는 일</h3>
-    <p class="lead">촬영·디자인 발주·채용·문서까지, 각 프로젝트가 굴러가게 하는 바닥을 만들었습니다.</p>
-  </header>
-  <div class="pdetail-grid">
-    <div class="pdetail-text">
-      <div class="blk"><h4>촬영 · 디자인</h4><ul><li>4개 브랜드 메뉴·매장 촬영 10회 이상 (쌩메구로 메뉴 578컷, 송강점 오픈 488컷 등)</li><li>디자인·인쇄물 발주 53건, 353만 원 관리 (1~6월)</li></ul></div><div class="blk"><h4>팀 운영</h4><ul><li>채용 3명(콘텐츠 마케터 1, 디자이너 2), 채용공고 템플릿·온보딩 안내서</li><li>조직 R&amp;R V3, 주간회의 회의록, 마케팅팀 KPI 프레임(B2B CPL · B2C 매출 · 브랜드 검색량)</li><li>기안·지출결의 약 58건 작성</li></ul></div>
-      
-      <div class="kpis k3"><div class="kpi"><b>53<small>건</small></b><span>디자인 발주 관리</span></div><div class="kpi"><b>3<small>명</small></b><span>채용·온보딩</span></div><div class="kpi"><b>85<small>%</small></b><span>11월 2주차 팀 업무<br>완료율 (53건 중 45건)</span></div></div>
-      
-    </div>
-    <div class="gal g2"><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/mi_suyuk.jpg" data-cap="만인국밥 메뉴 촬영" aria-label="이미지 확대: 만인국밥 메뉴 촬영">
-    <img src="img/mi_suyuk.jpg" alt="만인국밥 메뉴 촬영" width="1280" height="1600" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>만인국밥 메뉴 촬영</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/yp_bowl.jpg" data-cap="양평 효자점 플레이스 보정본" aria-label="이미지 확대: 양평 효자점 플레이스 보정본">
-    <img src="img/yp_bowl.jpg" alt="양평 효자점 플레이스 보정본" width="1600" height="1201" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>양평 효자점 플레이스 보정본</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/sg_neon.jpg" data-cap="송강점 오픈 매장 촬영" aria-label="이미지 확대: 송강점 오픈 매장 촬영">
-    <img src="img/sg_neon.jpg" alt="송강점 오픈 매장 촬영" width="1600" height="1067" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>송강점 오픈 매장 촬영</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom" data-src="img/budae.jpg" data-cap="무시로 부대찌개 신메뉴 촬영" aria-label="이미지 확대: 무시로 부대찌개 신메뉴 촬영">
-    <img src="img/budae.jpg" alt="무시로 부대찌개 신메뉴 촬영" width="1600" height="1067" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>무시로 부대찌개 신메뉴 촬영</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/side.jpg" data-cap="메뉴 컷아웃 촬영 (새우튀김)" aria-label="이미지 확대: 메뉴 컷아웃 촬영 (새우튀김)">
-    <img src="img/side.jpg" alt="메뉴 컷아웃 촬영 (새우튀김)" width="1600" height="1200" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>메뉴 컷아웃 촬영 (새우튀김)</figcaption>
-</figure><figure class="shot-fig">
-  <button type="button" class="shot zoom contain" data-src="img/chicken_ph.jpg" data-cap="메뉴 컷아웃 촬영 (치킨)" aria-label="이미지 확대: 메뉴 컷아웃 촬영 (치킨)">
-    <img src="img/chicken_ph.jpg" alt="메뉴 컷아웃 촬영 (치킨)" width="600" height="600" loading="lazy" decoding="async">
-    <span class="zoom-ico" aria-hidden="true">확대</span>
-  </button>
-  <figcaption>메뉴 컷아웃 촬영 (치킨)</figcaption>
-</figure></div>
-  </div>
-</article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= TIMELINE ================= -->
-  <section class="sec" id="timeline" aria-labelledby="tlTitle">
-    <div class="wrap tl-wrap reveal">
-      <div class="tl-side">
-        <div>
-          <p class="kick">TIMELINE</p>
-          <h2 id="tlTitle">2026년<br>월별 주요 업무</h2>
-          <p class="lead">월을 눌러 펼치고 접을 수 있습니다. 3~10월 항목은 주간보고 원본 화면에서 판독했습니다.</p>
-        </div>
-        <button type="button" class="btn small tl-toggle" id="tlToggle" aria-expanded="true" aria-label="타임라인 전체 접기">전체 접기</button>
-      </div>
-      <div class="tl-list">
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-1"><span class="tl-month">01월</span><span class="tl-head">무시로 홈페이지 기준선 측정</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-1"><div class="tl-panel-in"><p>무시로 홈페이지 방문 기준선 측정 (월 방문 약 100 · 가맹문의 0)</p></div></div>
-</div>
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-2"><span class="tl-month">02월</span><span class="tl-head">쌩메구로 인스타 운영 시작</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-2"><div class="tl-panel-in"><p>쌩메구로 인스타 운영 시작, 브랜드 톤앤매너</p></div></div>
-</div>
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-3"><span class="tl-month">03월</span><span class="tl-head">효자점 이벤트 · 대학 MT 제휴</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-3"><div class="tl-panel-in"><p>쌩메구로 효자점 이벤트(팔로워 71→106), 대학 MT 제휴, 무시로 유튜브 가맹 광고</p></div></div>
-</div>
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-4"><span class="tl-month">04월</span><span class="tl-head">GDN → 팝업·신규 페이지, 하루 DB 5건</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-4"><div class="tl-panel-in"><p>무시로 GDN → 팝업·신규 페이지 → 하루 DB 5건, 광고효율 비교분석표, 성대점 오픈 준비</p></div></div>
-</div>
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-5"><span class="tl-month">05월</span><span class="tl-head">성대점 오픈 (ROAS 1,579%)</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-5"><div class="tl-panel-in"><p>쌩메구로 성대점 오픈 마케팅 (ROAS 1,579%), 체험단·인플루언서</p></div></div>
-</div>
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-6"><span class="tl-month">06월</span><span class="tl-head">종강 비수기 대응, 리뷰 0→16건</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-6"><div class="tl-panel-in"><p>종강 비수기 대응(리뷰 0→16건/주), 공식 블로그 개설, 콘텐츠 마케터 합류</p></div></div>
-</div>
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-7"><span class="tl-month">07월</span><span class="tl-head">예산 축소 분석 · 상생 프로모션</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-7"><div class="tl-panel-in"><p>예산 축소 영향 분석, 무시로 상생 프로모션, 양평 가맹점 오픈 지원</p></div></div>
-</div>
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-8"><span class="tl-month">08월</span><span class="tl-head">소주무한 (부송 +67.4%)</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-8"><div class="tl-panel-in"><p>소주무한 프로모션 (부송 +67.4% · 효자 +7.8%), 쌩메구로 세트메뉴 테스트</p></div></div>
-</div>
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-9"><span class="tl-month">09월</span><span class="tl-head">홈페이지 이관 · 70곳 전수조사</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-9"><div class="tl-panel-in"><p>무시로 홈페이지 자사 이관 · 대표번호, 양평 70곳 플레이스 전수조사, 업무 자동화 도구</p></div></div>
-</div>
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-10"><span class="tl-month">10월</span><span class="tl-head">스꾸타운 · 송강점 오픈 · 브랜드관리 승인</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-10"><div class="tl-panel-in"><p>스꾸타운 제휴(+18.7%), 송강점 오픈 이벤트(조회 1.6만), 양평 홈페이지 이관, 브랜드관리 승인, 조리교육영상 촬영</p></div></div>
-</div>
-<div class="tl-item is-open">
-  <h3><button type="button" class="tl-btn" aria-expanded="true" aria-controls="tl-11"><span class="tl-month">11월</span><span class="tl-head">시식회 퍼널 · 인스타툰 6편</span><span class="tl-ico" aria-hidden="true"></span></button></h3>
-  <div class="tl-panel" id="tl-11"><div class="tl-panel-in"><p>예비창업자 시식회 퍼널, 인스타툰 6편 · 숏폼 5편, 조리교육영상 4편, 연말 프로모션 기획</p></div></div>
-</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= NEXT ================= -->
-  <section class="next" id="next" aria-labelledby="nextTitle">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="kick">NEXT</p>
-        <h2 id="nextTitle">진행 중인 일</h2>
-        <p class="lead">12월에 예정된 실행과, 아직 결과가 나오지 않은 측정 항목입니다.</p>
-      </div>
-      <div class="next-grid reveal">
-<article class="next-card"><span class="when">12/09 · 12/16</span><h3>예비창업자 시식회</h3><p>송강점에서 진행합니다. 참석·상담 전환을 측정한 뒤 월 1회 정기 시식회로 구조화할 계획입니다.</p></article>
-<article class="next-card"><span class="when">12/19 – 12/31</span><h3>직영점 연말 프로모션</h3><p>무시로 부송점 · 양평 효자점. 브랜드별 온라인 홍보 각 30만 원으로 집행합니다.</p></article>
-<article class="next-card"><span class="when">12/23</span><h3>만인국밥 · 송년회</h3><p>전북대점 인플루언서 릴스 섭외, JFC 합동 송년회 기획·영상을 맡습니다.</p></article>
-      </div>
-      <div class="sign reveal">
-        <div><b>김진혁</b><span>JFC 본사 마케팅팀 대리</span></div>
-        <p class="sign-note">2026. 01 – 11 · 프로젝트 12건<br>수치는 주간보고·성과보고 원문 기준입니다.</p>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-foot">
-  <div class="wrap foot-in">
-    <p>© 2026 김진혁 · JFC 본사 마케팅팀</p>
-    <p>이미지의 상표·메뉴는 각 브랜드의 자산입니다.</p>
-    <a class="to-top" href="#top">맨 위로 ↑</a>
-  </div>
-</footer>
-
-<!-- lightbox -->
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="이미지 확대 보기" hidden>
-  <button type="button" class="lb-close" id="lbClose" aria-label="닫기">×</button>
-  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="이전 이미지">‹</button>
-  <div class="lb-stage">
-    <p class="lb-count" id="lbCount">01 / 01</p>
-    <img class="lb-img" id="lbImg" alt="">
-    <p class="lb-cap" id="lbCap"></p>
-  </div>
-  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="다음 이미지">›</button>
-</div>
-
-<script>
-/* 김진혁 · 2026 마케팅 포트폴리오 — interactions */
-(function () {
-  'use strict';
-
-  var d = document;
-  var head = d.getElementById('siteHead');
-  var bar = d.getElementById('progressBar');
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* ---------- progress + header state ---------- */
-  var ticking = false;
-  function onScroll() {
-    var y = window.pageYOffset || d.documentElement.scrollTop || 0;
-    var h = d.documentElement.scrollHeight - window.innerHeight;
-    if (bar) bar.style.width = (h > 0 ? Math.min(100, (y / h) * 100) : 0) + '%';
-    if (head) head.classList.toggle('is-stuck', y > 6);
-    ticking = false;
-  }
-  window.addEventListener('scroll', function () {
-    if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
-  }, { passive: true });
-  onScroll();
-
-  /* ---------- mobile menu ---------- */
-  var menuBtn = d.getElementById('menuBtn');
-  var nav = d.getElementById('nav');
-  function closeMenu() {
-    if (!head || !menuBtn) return;
-    head.classList.remove('open');
-    menuBtn.setAttribute('aria-expanded', 'false');
-  }
-  if (menuBtn && head && nav) {
-    menuBtn.addEventListener('click', function () {
-      var open = head.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-    nav.addEventListener('click', function (e) {
-      if (e.target.closest('a')) closeMenu();
-    });
-    d.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') closeMenu();
-    });
-    window.addEventListener('resize', function () {
-      if (window.innerWidth > 820) closeMenu();
-    });
-  }
-
-  /* ---------- scroll spy ---------- */
-  var navLinks = Array.prototype.slice.call(d.querySelectorAll('#nav a[href^="#"]'));
-  var sections = navLinks.map(function (a) { return d.querySelector(a.getAttribute('href')); }).filter(Boolean);
-  if ('IntersectionObserver' in window && sections.length) {
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        var id = '#' + entry.target.id;
-        navLinks.forEach(function (a) { a.classList.toggle('is-active', a.getAttribute('href') === id); });
-      });
-    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
-    sections.forEach(function (s) { spy.observe(s); });
-  }
-
-  /* ---------- reveal on scroll ---------- */
-  var reveals = Array.prototype.slice.call(d.querySelectorAll('.reveal'));
-  if (reduce || !('IntersectionObserver' in window)) {
-    reveals.forEach(function (el) { el.classList.add('in'); });
-  } else {
-    var ro = new IntersectionObserver(function (entries, obs) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { entry.target.classList.add('in'); obs.unobserve(entry.target); }
-      });
-    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
-    reveals.forEach(function (el) { ro.observe(el); });
-  }
-
-  /* ---------- automation tabs ---------- */
-  var tabs = Array.prototype.slice.call(d.querySelectorAll('[role="tab"]'));
-  var panels = tabs.map(function (t) { return d.getElementById(t.getAttribute('aria-controls')); });
-  function selectTab(index, focus) {
-    tabs.forEach(function (t, i) {
-      var on = i === index;
-      t.setAttribute('aria-selected', on ? 'true' : 'false');
-      t.setAttribute('tabindex', on ? '0' : '-1');
-      if (panels[i]) panels[i].hidden = !on;
-    });
-    if (focus && tabs[index]) tabs[index].focus();
-  }
-  tabs.forEach(function (tab, i) {
-    tab.addEventListener('click', function () { selectTab(i, false); });
-    tab.addEventListener('keydown', function (e) {
-      var next = null;
-      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (i + 1) % tabs.length;
-      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (i - 1 + tabs.length) % tabs.length;
-      else if (e.key === 'Home') next = 0;
-      else if (e.key === 'End') next = tabs.length - 1;
-      if (next !== null) { e.preventDefault(); selectTab(next, true); }
-    });
-  });
-
-  /* ---------- project filter ---------- */
-  var chips = Array.prototype.slice.call(d.querySelectorAll('.chip[data-filter]'));
-  var cards = Array.prototype.slice.call(d.querySelectorAll('.pcard'));
-  var details = Array.prototype.slice.call(d.querySelectorAll('.pdetail'));
-  var countEl = d.getElementById('filterCount');
-  var emptyEl = d.getElementById('filterEmpty');
-  function matches(el, filter) {
-    var cats = (el.getAttribute('data-cats') || '').split(/\s+/);
-    return filter === 'all' || cats.indexOf(filter) !== -1;
-  }
-  function applyFilter(filter) {
-    var shown = 0;
-    cards.forEach(function (card) {
-      var on = matches(card, filter);
-      card.hidden = !on;
-      if (on) shown++;
-    });
-    details.forEach(function (detail) { detail.hidden = !matches(detail, filter); });
-    chips.forEach(function (chip) {
-      var on = chip.getAttribute('data-filter') === filter;
-      chip.classList.toggle('is-on', on);
-      chip.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
-    if (countEl) countEl.textContent = shown + '개 프로젝트';
-    if (emptyEl) emptyEl.hidden = shown !== 0;
-  }
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () { applyFilter(chip.getAttribute('data-filter')); });
-  });
-
-  /* ---------- timeline accordion ---------- */
-  var tlItems = Array.prototype.slice.call(d.querySelectorAll('.tl-item'));
-  var tlToggle = d.getElementById('tlToggle');
-  function setItem(item, open) {
-    item.classList.toggle('is-open', open);
-    var btn = item.querySelector('.tl-btn');
-    if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  }
-  function allOpen() {
-    return tlItems.length > 0 && tlItems.every(function (it) { return it.classList.contains('is-open'); });
-  }
-  function syncToggle() {
-    if (!tlToggle) return;
-    var open = allOpen();
-    tlToggle.textContent = open ? '전체 접기' : '전체 펼치기';
-    tlToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    tlToggle.setAttribute('aria-label', open ? '타임라인 전체 접기' : '타임라인 전체 펼치기');
-  }
-  if (window.innerWidth <= 700) tlItems.forEach(function (it) { setItem(it, false); });
-  tlItems.forEach(function (item) {
-    var btn = item.querySelector('.tl-btn');
-    if (!btn) return;
-    btn.addEventListener('click', function () {
-      setItem(item, !item.classList.contains('is-open'));
-      syncToggle();
-    });
-  });
-  if (tlToggle) {
-    tlToggle.addEventListener('click', function () {
-      var open = allOpen();
-      tlItems.forEach(function (it) { setItem(it, !open); });
-      syncToggle();
-    });
-  }
-  syncToggle();
-
-  /* ---------- lightbox ---------- */
-  var lb = d.getElementById('lb');
-  var lbImg = d.getElementById('lbImg');
-  var lbCap = d.getElementById('lbCap');
-  var lbCount = d.getElementById('lbCount');
-  var lbClose = d.getElementById('lbClose');
-  var lbPrev = d.getElementById('lbPrev');
-  var lbNext = d.getElementById('lbNext');
-  var zooms = Array.prototype.slice.call(d.querySelectorAll('.zoom'));
-  var current = 0;
-  var lastFocus = null;
-
-  function pad(n) { return n < 10 ? '0' + n : String(n); }
-
-  function openLb(index) {
-    if (!lb || !lbImg || !zooms.length) return;
-    current = (index + zooms.length) % zooms.length;
-    var trigger = zooms[current];
-    var img = trigger.querySelector('img');
-    var src = trigger.getAttribute('data-src') || (img ? img.getAttribute('src') : '');
-    lbImg.setAttribute('src', src);
-    lbImg.setAttribute('alt', img ? (img.getAttribute('alt') || '') : '');
-    if (lbCap) lbCap.textContent = trigger.getAttribute('data-cap') || '';
-    if (lbCount) lbCount.textContent = pad(current + 1) + ' / ' + pad(zooms.length);
-    lastFocus = d.activeElement;
-    lb.hidden = false;
-    window.requestAnimationFrame(function () { lb.classList.add('open'); });
-    d.body.style.overflow = 'hidden';
-    if (lbClose) lbClose.focus();
-  }
-
-  function closeLb() {
-    if (!lb) return;
-    lb.classList.remove('open');
-    d.body.style.overflow = '';
-    window.setTimeout(function () {
-      lb.hidden = true;
-      if (lbImg) lbImg.removeAttribute('src');
-    }, reduce ? 0 : 220);
-    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
-  }
-
-  function stepLb(delta) { openLb(current + delta); }
-
-  zooms.forEach(function (trigger, i) {
-    trigger.addEventListener('click', function (e) {
-      e.preventDefault();
-      openLb(i);
-    });
-  });
-
-  if (lb) {
-    lb.addEventListener('click', function (e) {
-      if (e.target === lb || e.target.classList.contains('lb-stage')) closeLb();
-    });
-    if (lbClose) lbClose.addEventListener('click', closeLb);
-    if (lbPrev) lbPrev.addEventListener('click', function () { stepLb(-1); });
-    if (lbNext) lbNext.addEventListener('click', function () { stepLb(1); });
-    lb.addEventListener('keydown', function (e) {
-      if (e.key === 'Tab') {
-        var focusables = Array.prototype.slice.call(lb.querySelectorAll('button'));
-        if (!focusables.length) return;
-        var first = focusables[0];
-        var last = focusables[focusables.length - 1];
-        if (e.shiftKey && d.activeElement === first) { e.preventDefault(); last.focus(); }
-        else if (!e.shiftKey && d.activeElement === last) { e.preventDefault(); first.focus(); }
-      }
-    });
-    d.addEventListener('keydown', function (e) {
-      if (lb.hidden) return;
-      if (e.key === 'Escape') { e.preventDefault(); closeLb(); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); stepLb(-1); }
-      else if (e.key === 'ArrowRight') { e.preventDefault(); stepLb(1); }
-    });
-
-    var touchX = 0, touchY = 0;
-    lb.addEventListener('touchstart', function (e) {
-      if (e.touches.length === 1) { touchX = e.touches[0].clientX; touchY = e.touches[0].clientY; }
-    }, { passive: true });
-    lb.addEventListener('touchend', function (e) {
-      if (!e.changedTouches.length) return;
-      var dx = e.changedTouches[0].clientX - touchX;
-      var dy = e.changedTouches[0].clientY - touchY;
-      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) stepLb(dx < 0 ? 1 : -1);
-    }, { passive: true });
-  }
-})();
-
-</script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
 </body>
 </html>
