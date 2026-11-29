@@ -772,7 +772,7 @@
         const scopesText = selectedScopes.size ? Array.from(selectedScopes).join(', ') : '미선택';
         const memoText = memoInput && memoInput.value.trim() ? memoInput.value.trim() : '별도 메모 없음';
         const briefText = [
-          '[김진혁 · 2026 마케팅 · 그로스 쇼케이스 협업 브리프]',
+          '[김진혁 · 채용 / 면접 / 커피챗 제안 메모]',
           '- 담당자: ' + DATA.meta.ownerName + ' (' + DATA.meta.ownerTitle + ' · 현재 JFC 전념)',
           '- 이메일: ' + DATA.contact.email,
           '- 관심 영역: ' + selectedDomain,
@@ -811,8 +811,8 @@
           preview.hidden = false;
         }
         feedback.textContent = copied
-          ? '협업 브리프가 클립보드에 복사되었습니다.'
-          : '아래 브리프 텍스트가 생성되었습니다.';
+          ? '면접 · 커피챗 제안 메모가 클립보드에 복사되었습니다.'
+          : '아래 제안 메모 텍스트가 생성되었습니다.';
       });
     }
   }
