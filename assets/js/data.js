@@ -382,35 +382,35 @@ window.PORTFOLIO_DATA = {
       ],
       cardKpis: [
         { value: '2.3만 회', label: '릴스 조회수' },
-        { value: '50여 장', label: '현장 에셋' },
-        { value: '2개교', label: '대학 제휴' }
+        { value: '549회', label: '릴스 공유수' },
+        { value: '50여 장', label: '현장 에셋' }
       ],
       kpis: [
         { value: '2.3만 회', label: '인스타그램 릴스 조회수 (기존 평균 100회 대비 대폭 상승)' },
-        { value: '50여 장', label: '2차 활용 가능한 고감도 현장 스냅·바이럴 사진 확보 (제작 비용 절감)' },
-        { value: '2개교', label: '우석대·전주비전대 주류 협찬 및 학생증 인증 할인 매장 유입 연계' }
+        { value: '549회', label: '릴스 공유수 (대학생 자발적 바이럴 확산)' },
+        { value: '50여 장', label: '2차 활용 가능한 고감도 현장 스냅·바이럴 사진 확보 (제작 비용 절감)' }
       ],
       chart: {
-        title: '대학 제휴 바이럴 성과 · 릴스 조회수 및 에셋',
+        title: '대학 제휴 바이럴 성과 · 릴스 조회수 및 공유',
         rows: [
           { label: '프로모션 릴스 조회수', valueText: '23,000회 (2.3만)', pct: 100, hot: true },
-          { label: '기존 릴스 평균 조회수', valueText: '100회', pct: 2, hot: false },
-          { label: '2차 활용 현장 스냅 확보', valueText: '50여 장', pct: 72, hot: true }
+          { label: '릴스 공유 수', valueText: '549회', pct: 74, hot: true },
+          { label: '기존 릴스 평균 조회수', valueText: '100회', pct: 2, hot: false }
         ]
       },
       reelShowcase: {
         label: '현장 릴스 · 대학교 MT 주류 지원',
         title: '우석대 · 전주비전대 MT 주류 협찬 릴스',
-        metric: '조회수 2.3만 회 · 현장 스냅 50여 장',
-        outerLabel: '릴스 · 조회수 2.3만 회 · 현장 스냅 50여 장',
-        description: '우석대학교·전주비전대학교 MT 현장 주류 협찬과 학생증 인증 할인 프로모션을 릴스로 담아 기존 평균(100회) 대비 조회수 2.3만 회를 기록했습니다.',
-        url: 'https://trusting-tub-0de.notion.site/JFC-3717f14e6e5080c5ae72d465dee1a895',
-        ctaLabel: '노션 상세 보기',
+        metric: '공유 549 · 조회수 2.3만 회',
+        outerLabel: '릴스 · 공유 549 · 조회수 2.3만 회',
+        description: '우석대학교·전주비전대학교 MT 현장 주류 협찬과 학생증 인증 할인 프로모션을 릴스로 담아 조회수 2.3만 회와 공유 549회를 기록했습니다.',
+        url: 'https://www.instagram.com/reel/DWgJjaEkqdQ/',
+        ctaLabel: '인스타그램 릴스 보기',
         zoomLabel: '릴스 화면 확대',
-        caption: '대학교 MT 주류 지원 릴스 · 조회수 2.3만',
-        media: { src: 'img/univ_mt_reel.jpg', alt: '대학교 MT 주류 지원 릴스 (조회수 2.3만)', caption: '대학교 MT 주류 지원 릴스 (우석대·전주비전대 · 2.3만 회)', fit: 'ui', w: 189, h: 284 }
+        caption: '대학교 MT 주류 지원 릴스 · 공유 549 · 조회수 2.3만',
+        media: { src: 'img/univ_mt_reel.jpg', alt: '대학교 MT 주류 지원 릴스 (공유 549 · 조회수 2.3만)', caption: '대학교 MT 주류 지원 릴스 (우석대·전주비전대 · 공유 549 · 2.3만 회)', fit: 'ui', w: 977, h: 1735 }
       },
-      source: '출처: 노션 포트폴리오 — [JFC] 전주비전대, 우석대 주류협찬 프로모션 (2026.03~04).',
+      source: '출처: 노션 포트폴리오 — [JFC] 전주비전대, 우석대 주류협찬 프로모션 (2026.03~04) 및 인스타그램 원본 릴스·피드.',
       sourceLink: {
         label: '노션 프로젝트 상세 보기',
         url: 'https://trusting-tub-0de.notion.site/JFC-3717f14e6e5080c5ae72d465dee1a895'
@@ -418,9 +418,9 @@ window.PORTFOLIO_DATA = {
       caveat: '할인 이벤트를 통한 인근 대학생 고객 유입 및 지역 상권 내 브랜드 인지 최적화 사례입니다.',
       thumb: { src: 'img/univ_mt_vision.jpg', alt: '전주 비전대학교 MT 현장 with 쌩메구로', fit: 'ui', pos: '50% 50%' },
       media: [
-        { src: 'img/univ_mt_vision.jpg', alt: '전주 비전대학교 MT 현장 with 쌩메구로', caption: '전주 비전대학교 MT 현장 (인스타 피드)', fit: 'ui', w: 241, h: 177 },
-        { src: 'img/univ_mt_woosuk.jpg', alt: '완주 우석대학교 MT 현장 with 쌩메구로', caption: '완주 우석대학교 MT 현장 (인스타 피드)', fit: 'ui', w: 234, h: 173 },
-        { src: 'img/univ_mt_reel.jpg', alt: '대학교 MT 주류 지원 릴스 (조회수 2.3만)', caption: '대학교 MT 주류 지원 릴스 (우석대·전주비전대 · 2.3만 회)', fit: 'ui', w: 189, h: 284 }
+        { src: 'img/univ_mt_vision.jpg', alt: '전주 비전대학교 MT 현장 with 쌩메구로', caption: '전주 비전대학교 MT 현장 (인스타 피드)', fit: 'ui', w: 1440, h: 1800 },
+        { src: 'img/univ_mt_woosuk.jpg', alt: '완주 우석대학교 MT 현장 with 쌩메구로', caption: '완주 우석대학교 MT 현장 (인스타 피드)', fit: 'ui', w: 1440, h: 1800 },
+        { src: 'img/univ_mt_reel.jpg', alt: '대학교 MT 주류 지원 릴스 (공유 549 · 조회수 2.3만)', caption: '대학교 MT 주류 지원 릴스 (공유 549 · 조회수 2.3만)', fit: 'ui', w: 977, h: 1735 }
       ]
     },
     {
