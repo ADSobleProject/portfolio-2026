@@ -364,8 +364,68 @@ window.PORTFOLIO_DATA = {
 
   projects: [
     {
-      id: 'p01',
+      id: 'p13',
       num: '01',
+      categories: ['b2c'],
+      categoryLabels: ['B2C 매장 매출', 'B2B 제휴'],
+      brand: 'JFC 로컬 대학 제휴 · 전주권 매장',
+      period: '2026. 03 – 04',
+      title: '로컬 대학 연계 온·오프라인 통합 바이럴 프로모션',
+      shortTitle: '전주비전대·우석대 주류협찬 및 릴스 바이럴',
+      summary: '우석대·전주비전대 축제·MT 주류 협찬과 학생증 인증 할인, 릴스 바이럴을 연계해 조회수 2.3만 회와 현장 스냅 50여 장을 확보.',
+      challenge: '핵심 타깃인 대학생층의 브랜드 인지도를 높이고, 현장 관심을 실제 오프라인 매장 방문과 상권 내 락인으로 연결해야 했습니다.',
+      workHeading: '실행 내역',
+      workItems: [
+        '[B2B 제휴] 우석대학교·전주비전대학교 대상 주류 협찬 및 MT·축제 제휴 기획',
+        '[온라인 바이럴] 현장 및 혜택 중심의 인스타그램 릴스 콘텐츠 기획·제작',
+        '[오프라인 집객] 참여 학생 대상 \'학생증 인증 매장 할인 프로모션\' 전개로 온·오프라인 연계'
+      ],
+      cardKpis: [
+        { value: '2.3만 회', label: '릴스 조회수' },
+        { value: '50여 장', label: '현장 에셋' },
+        { value: '2개교', label: '대학 제휴' }
+      ],
+      kpis: [
+        { value: '2.3만 회', label: '인스타그램 릴스 조회수 (기존 평균 100회 대비 대폭 상승)' },
+        { value: '50여 장', label: '2차 활용 가능한 고감도 현장 스냅·바이럴 사진 확보 (제작 비용 절감)' },
+        { value: '2개교', label: '우석대·전주비전대 주류 협찬 및 학생증 인증 할인 매장 유입 연계' }
+      ],
+      chart: {
+        title: '대학 제휴 바이럴 성과 · 릴스 조회수 및 에셋',
+        rows: [
+          { label: '프로모션 릴스 조회수', valueText: '23,000회 (2.3만)', pct: 100, hot: true },
+          { label: '기존 릴스 평균 조회수', valueText: '100회', pct: 2, hot: false },
+          { label: '2차 활용 현장 스냅 확보', valueText: '50여 장', pct: 72, hot: true }
+        ]
+      },
+      reelShowcase: {
+        label: '현장 릴스 · 대학교 MT 주류 지원',
+        title: '우석대 · 전주비전대 MT 주류 협찬 릴스',
+        metric: '조회수 2.3만 회 · 현장 스냅 50여 장',
+        outerLabel: '릴스 · 조회수 2.3만 회 · 현장 스냅 50여 장',
+        description: '우석대학교·전주비전대학교 MT 현장 주류 협찬과 학생증 인증 할인 프로모션을 릴스로 담아 기존 평균(100회) 대비 조회수 2.3만 회를 기록했습니다.',
+        url: 'https://trusting-tub-0de.notion.site/JFC-3717f14e6e5080c5ae72d465dee1a895',
+        ctaLabel: '노션 상세 보기',
+        zoomLabel: '릴스 화면 확대',
+        caption: '대학교 MT 주류 지원 릴스 · 조회수 2.3만',
+        media: { src: 'img/univ_mt_reel.jpg', alt: '대학교 MT 주류 지원 릴스 (조회수 2.3만)', caption: '대학교 MT 주류 지원 릴스 (우석대·전주비전대 · 2.3만 회)', fit: 'ui', w: 189, h: 284 }
+      },
+      source: '출처: 노션 포트폴리오 — [JFC] 전주비전대, 우석대 주류협찬 프로모션 (2026.03~04).',
+      sourceLink: {
+        label: '노션 프로젝트 상세 보기',
+        url: 'https://trusting-tub-0de.notion.site/JFC-3717f14e6e5080c5ae72d465dee1a895'
+      },
+      caveat: '할인 이벤트를 통한 인근 대학생 고객 유입 및 지역 상권 내 브랜드 인지 최적화 사례입니다.',
+      thumb: { src: 'img/univ_mt_vision.jpg', alt: '전주 비전대학교 MT 현장 with 쌩메구로', fit: 'ui', pos: '50% 50%' },
+      media: [
+        { src: 'img/univ_mt_vision.jpg', alt: '전주 비전대학교 MT 현장 with 쌩메구로', caption: '전주 비전대학교 MT 현장 (인스타 피드)', fit: 'ui', w: 241, h: 177 },
+        { src: 'img/univ_mt_woosuk.jpg', alt: '완주 우석대학교 MT 현장 with 쌩메구로', caption: '완주 우석대학교 MT 현장 (인스타 피드)', fit: 'ui', w: 234, h: 173 },
+        { src: 'img/univ_mt_reel.jpg', alt: '대학교 MT 주류 지원 릴스 (조회수 2.3만)', caption: '대학교 MT 주류 지원 릴스 (우석대·전주비전대 · 2.3만 회)', fit: 'ui', w: 189, h: 284 }
+      ]
+    },
+    {
+      id: 'p01',
+      num: '02',
       categories: ['b2c'],
       categoryLabels: ['B2C 매장 매출'],
       brand: '쌩메구로 성균관대역점',
@@ -423,7 +483,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p02',
-      num: '02',
+      num: '03',
       categories: ['b2c'],
       categoryLabels: ['B2C 매장 매출'],
       brand: '쌩메구로',
@@ -462,7 +522,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p03',
-      num: '03',
+      num: '04',
       categories: ['b2c'],
       categoryLabels: ['B2C 매장 매출'],
       brand: '무시로감자탕 · 양평해장국 직영점',
@@ -501,7 +561,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p04',
-      num: '04',
+      num: '05',
       categories: ['b2c', 'b2b'],
       categoryLabels: ['B2C 매장 매출', 'B2B 가맹 리드'],
       brand: '무시로감자탕 대전 송강점 외 가맹점 9곳',
@@ -550,7 +610,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p05',
-      num: '05',
+      num: '06',
       categories: ['b2b', 'ai'],
       categoryLabels: ['B2B 가맹 리드', 'AI·자동화·인프라'],
       brand: '자연정가 양평해장국',
@@ -589,7 +649,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p06',
-      num: '06',
+      num: '07',
       categories: ['b2b'],
       categoryLabels: ['B2B 가맹 리드'],
       brand: '무시로감자탕 가맹 모집',
@@ -626,7 +686,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p07',
-      num: '07',
+      num: '08',
       categories: ['ai'],
       categoryLabels: ['AI·자동화·인프라'],
       brand: '무시로감자탕 · 양평해장국',
@@ -673,7 +733,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p08',
-      num: '08',
+      num: '09',
       categories: ['b2b', 'ai'],
       categoryLabels: ['B2B 가맹 리드', 'AI·자동화·인프라'],
       brand: '무시로감자탕 대전 예비창업자 시식회',
@@ -712,7 +772,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p09',
-      num: '09',
+      num: '10',
       categories: ['b2b'],
       categoryLabels: ['B2B 가맹 리드'],
       brand: '무시로감자탕 가맹 콘텐츠',
@@ -752,7 +812,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p10',
-      num: '10',
+      num: '11',
       categories: ['ai'],
       categoryLabels: ['AI·자동화·인프라'],
       brand: '무시로감자탕 가맹점 교육',
@@ -790,7 +850,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p11',
-      num: '11',
+      num: '12',
       categories: ['ai'],
       categoryLabels: ['AI·자동화·인프라'],
       brand: '팀 공통 인프라',
@@ -825,7 +885,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'p12',
-      num: '12',
+      num: '13',
       categories: ['ai'],
       categoryLabels: ['AI·자동화·인프라'],
       brand: '촬영 · 디자인 거버넌스 · 팀 운영',
@@ -863,50 +923,6 @@ window.PORTFOLIO_DATA = {
         { src: 'img/side.jpg', alt: '메뉴 컷아웃 촬영 (새우튀김)', caption: '메뉴 컷아웃 촬영 (새우튀김)', fit: 'ui', w: 1600, h: 1200 },
         { src: 'img/chicken_ph.jpg', alt: '메뉴 컷아웃 촬영 (치킨)', caption: '메뉴 컷아웃 촬영 (치킨)', fit: 'ui', w: 600, h: 600 }
       ]
-    },
-    {
-      id: 'p13',
-      num: '13',
-      categories: ['b2c'],
-      categoryLabels: ['B2C 매장 매출', 'B2B 제휴'],
-      brand: 'JFC 로컬 대학 제휴 · 전주권 매장',
-      period: '2026. 03 – 04',
-      title: '로컬 대학 연계 온·오프라인 통합 바이럴 프로모션',
-      shortTitle: '전주비전대·우석대 주류협찬 및 릴스 바이럴',
-      summary: '우석대·전주비전대 축제 주류 협찬과 학생증 인증 할인, 릴스 바이럴을 연계해 조회수 2.3만 회와 현장 스냅 50여 장을 확보.',
-      challenge: '핵심 타깃인 대학생층의 브랜드 인지도를 높이고, 축제 현장의 관심을 실제 오프라인 매장 방문과 상권 내 락인으로 연결해야 했습니다.',
-      workHeading: '실행 내역',
-      workItems: [
-        '[B2B 제휴] 우석대학교·전주비전대학교 대상 주류 협찬 및 축제 제휴 기획',
-        '[온라인 바이럴] 축제 현장 및 혜택 중심의 인스타그램 릴스 콘텐츠 기획·제작',
-        '[오프라인 집객] 축제 참여 학생 대상 \'학생증 인증 매장 할인 프로모션\' 전개로 온·오프라인 연계'
-      ],
-      cardKpis: [
-        { value: '2.3만 회', label: '릴스 조회수' },
-        { value: '50여 장', label: '현장 에셋' },
-        { value: '2개교', label: '대학 제휴' }
-      ],
-      kpis: [
-        { value: '2.3만 회', label: '인스타그램 릴스 조회수 (기존 평균 100회 대비 대폭 상승)' },
-        { value: '50여 장', label: '2차 활용 가능한 고감도 현장 스냅·바이럴 사진 확보 (제작 비용 절감)' },
-        { value: '2개교', label: '우석대·전주비전대 주류 협찬 및 학생증 인증 할인 매장 유입 연계' }
-      ],
-      chart: {
-        title: '대학 제휴 바이럴 성과 · 릴스 조회수 및 에셋',
-        rows: [
-          { label: '프로모션 릴스 조회수', valueText: '23,000회 (2.3만)', pct: 100, hot: true },
-          { label: '기존 릴스 평균 조회수', valueText: '100회', pct: 2, hot: false },
-          { label: '2차 활용 현장 스냅 확보', valueText: '50여 장', pct: 72, hot: true }
-        ]
-      },
-      source: '출처: 노션 포트폴리오 — [JFC] 전주비전대, 우석대 주류협찬 프로모션 (2026.03~04).',
-      sourceLink: {
-        label: '노션 프로젝트 상세 보기',
-        url: 'https://trusting-tub-0de.notion.site/JFC-3717f14e6e5080c5ae72d465dee1a895'
-      },
-      caveat: '할인 이벤트를 통한 인근 대학생 고객 유입 및 지역 상권 내 브랜드 인지 최적화 사례입니다.',
-      thumb: null,
-      media: []
     }
   ],
 
